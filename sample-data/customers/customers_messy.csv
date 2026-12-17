@@ -1,0 +1,39 @@
+customer_id,first_name,last_name,email,phone,street,city,state,zip,last_visit
+,PETER,DELUCA,PETER.DELUCA@OUTLOOK.COM,404-555-0114,2859 Market St,Scottdale,GA,30079,2026-05-11
+C1024,nadia,petrov,nadia.petrov@gmail.com,404.555.0123,1809 Memorial Dr,Clarkston,GA,30021,2026-11-08
+C1028,Karen,Sullivan,karen.sullivan@yahoo.com,(404) 555-0127,1654 Montreal Rd,Avondale Estates,GA,30002-7873,2026-11-18
+C1027,andre,baptiste,andre.baptiste@yahoo.com,(404) 555-0126,1362 Brockett Rd,Decatur,GA,30030,4/27/2026
+C1010,HANNAH,BROOKS,hannah.brooks@outlook.com,(404) 555-0109,2682 Ponce de Leon Ave,Clarkston,GA ,30021,09/10/26
+C1005,robert,o'neal,ROBERT.ONEAL@COMCAST.NET,1-404-555-0104,1390 Memorial Dr,Scottdale,Georgia,30079,2026-01-27
+C1018,Sarah,Lindqvist,Sarah.lindqvist@comcast.net ,(404) 555-0117,1643 N Indian Creek Dr,Scottdale,GA ,30079-8430,9/7/2026
+C1026,mei,wong,MEI.WONG@COMCAST.NET,+1 404 555 0125,4062 Memorial Dr,Stone Mountain,GA,30083,3/28/2026
+C1029,LUIS,MORENO,LUIS.MORENO@ICLOUD.COM,(404)555-0128,4052 Memorial Dr,Stone Mountain,Ga.,30083,02/14/26
+C1022,jessica,park,,404-555-0121,444 Montreal Rd,Avondale Estates,GA,30002-9734,4/15/2026
+C1005,robert,o'neal,ROBERT.ONEAL@COMCAST.NET,1-404-555-0104,1390 Memorial Dr,Scottdale,Georgia,30079,2026-01-27
+C1006,Linda,McKenzie,linda.mckenzie@gmail.com,(404)555-0105,587 Church St, avondale estates  ,GA,30002-7834,2026-04-08
+,,,,,,,,,
+C1008,Grace,Kim,,1-404-555-0107,2014 Brockett Rd,Stone Mountain,GA,30083,2026-08-01
+C1016,Olivia,Bennett,olivia.bennett@icloud.com,(404) 555-0115,1066 Montreal Rd,Clarkston,GA,30021,4/23/2026
+,Aisha,Mohammed,aisha.mohammed@yahoo.com,404.555.0102,871 N Indian Creek Dr,Avondale Estates,GA,30002,2026-05-05
+C1021,Daniel,Mbeki,daniel.mbeki@yahoo.com,(404)555-0120,1634 Rowland St,Clarkston,GA,30021,10/21/26
+C1002,James,Whitfield,JAMES.WHITFIELD@YAHOO.COM,404-555-0101,1612 Glendale Rd,Avondale Estates,GA ,30002,08/21/26
+C1001,maria,gonzalez,Maria.gonzalez@comcast.net ,1-404-555-0100,3914 N Indian Creek Dr,Decatur,Georgia,30030-8852,2026-09-28
+C1023,Thomas,Greene,thomas.greene@gmail.com,(404)555-0122,2794 Brockett Rd, tucker  ,GA,30084,"Jul 3, 2026"
+C1020,Rosa,Alvarez,rosa.alvarez@yahoo.com,(404)555-0119,103 Brockett Rd,Decatur,ga,30030,2026-10-10
+,andre,BAPTISTE,Andre.baptiste@yahoo.com ,1-404-555-0126,1362 Brockett Rd,Decatur,GA,30030,4/27/2026
+,Hannah,Brooks,hannah.brooks@outlook.com,(404) 555-0109,2682 Ponce de Leon Ave,Clarkston,Ga.,30021,9/10/2026
+C1012,emily,chen,emily.chen@icloud.com,(404) 555-0111,647 Church St, tucker  ,Georgia,30084,11/1/2026
+C1017,Ahmed,Yusuf,ahmed.yusuf@gmail.com,404.555.0116,590 N Indian Creek Dr,Clarkston,Ga.,30021,2026-08-06
+C1014,Fatima,Hassan,FATIMA.HASSAN@ICLOUD.COM,1-404-555-0113,698 Memorial Dr, decatur  ,Ga.,30030,"Nov 7, 2026"
+C1015,peter,deluca, peter.deluca@outlook.com,404.555.0114,2859 Market St,Scottdale,GA,30079,5/11/2026
+C1013,Marcus,Johnson,marcus.johnson@yahoo.com,(404) 555-0112,528 N Indian Creek Dr,Stone Mountain,GA ,30083,2026-07-23
+C1011,carlos,rivera,carlos.rivera@gmail.com,(404) 555-0110,4713 Market St,Clarkston,ga,30021,2026-07-04
+,KEVIN,THOMPSON,Kevin.thompson@yahoo.com ,4045550118,3534 Rowland St, scottdale  ,Ga.,30079,2026-02-13
+,,,,,,,,,
+C1025,WILLIAM,CARTER,WILLIAM.CARTER@COMCAST.NET,(404) 555-0124,3120 Indian Creek Dr, clarkston  ,GA,30021,"Oct 15, 2026"
+C1003,Aisha,Mohammed, aisha.mohammed@yahoo.com,+1 404 555 0102,871 N Indian Creek Dr,Avondale Estates,GA,30002,2026-05-05
+C1030,beth,ingram,beth.ingram@gmail.com,+1 404 555 0129,993 Church St,Clarkston,GA ,30021,2026-09-09
+C1009,David,Patel,DAVID.PATEL@GMAIL.COM,404.555.0108,3846 Brockett Rd,Scottdale,GA,30079-8967,7/18/2026
+C1004,TRAN,NGUYEN,tran.nguyen@comcast.net,4045550103,443 Memorial Dr, clarkston  ,GA,30021,"Jul 15, 2026"
+C1007,Samuel,Okafor,Samuel.okafor@gmail.com ,1-404-555-0106,3900 Indian Creek Dr,Avondale Estates,Georgia,30002-2893,2026-08-19
+C1019,Kevin,Thompson,kevin.thompson@yahoo.com,(404) 555-0118,3534 Rowland St,Scottdale,GA,30079,2026-02-13
