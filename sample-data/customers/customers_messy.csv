@@ -1,39 +1,778 @@
 customer_id,first_name,last_name,email,phone,street,city,state,zip,last_visit
-,PETER,DELUCA,PETER.DELUCA@OUTLOOK.COM,404-555-0114,2859 Market St,Scottdale,GA,30079,2026-05-11
-C1024,nadia,petrov,nadia.petrov@gmail.com,404.555.0123,1809 Memorial Dr,Clarkston,GA,30021,2026-11-08
-C1028,Karen,Sullivan,karen.sullivan@yahoo.com,(404) 555-0127,1654 Montreal Rd,Avondale Estates,GA,30002-7873,2026-11-18
-C1027,andre,baptiste,andre.baptiste@yahoo.com,(404) 555-0126,1362 Brockett Rd,Decatur,GA,30030,4/27/2026
-C1010,HANNAH,BROOKS,hannah.brooks@outlook.com,(404) 555-0109,2682 Ponce de Leon Ave,Clarkston,GA ,30021,09/10/26
-C1005,robert,o'neal,ROBERT.ONEAL@COMCAST.NET,1-404-555-0104,1390 Memorial Dr,Scottdale,Georgia,30079,2026-01-27
-C1018,Sarah,Lindqvist,Sarah.lindqvist@comcast.net ,(404) 555-0117,1643 N Indian Creek Dr,Scottdale,GA ,30079-8430,9/7/2026
-C1026,mei,wong,MEI.WONG@COMCAST.NET,+1 404 555 0125,4062 Memorial Dr,Stone Mountain,GA,30083,3/28/2026
-C1029,LUIS,MORENO,LUIS.MORENO@ICLOUD.COM,(404)555-0128,4052 Memorial Dr,Stone Mountain,Ga.,30083,02/14/26
-C1022,jessica,park,,404-555-0121,444 Montreal Rd,Avondale Estates,GA,30002-9734,4/15/2026
-C1005,robert,o'neal,ROBERT.ONEAL@COMCAST.NET,1-404-555-0104,1390 Memorial Dr,Scottdale,Georgia,30079,2026-01-27
-C1006,Linda,McKenzie,linda.mckenzie@gmail.com,(404)555-0105,587 Church St, avondale estates  ,GA,30002-7834,2026-04-08
+C1643,Camila,Okafor,camila.okafor@yahoo.com,(770) 555-5621,3304 Idlewood Rd,Stone Mountain,ga,30083,11/8/2026
+C1551,hussein,lee, hussein.lee@hotmail.com,470 555 8382,6213 Indian Creek Dr,Decatur,GA,30030,2026-09-24
+C1637,Ama,Torres, ama.torres@gmail.com,404 555 9779,2026 Church St,Decatur ,Georgia,30032-4689,2026-11-04
+C1172,EH,WALKER,eh.walker@outlook.com,470 555 1771,2736 Montreal Rd,Stone Mountain,GA,30083,03/14/26
+C1512,zachary,leblanc,zachary.leblanc@yahoo.com,470.555.1141,3036 Rowland St,Clarkston,GA,30021,09/03/26
+,Arjun,Gonzalez,arjun.gonzalez@comcast.net,(404) 555-7460,3014 Brockett Rd,Stone Mountain ,Ga.,30083,2026-05-26
+C1481,Mei,Torres, mei.torres@att.net,(404)555-3140,3824 Northern Ave,Tucker ,Georgia,30084,8/13/2026
+C1190,Jessica,Ahmed,jessica.ahmed@gmail.com,678 555 1206,3748 Memorial Dr,Clarkston,GA,30021,2026-03-20
+C1558,Wei,Rivera,wei.rivera@gmail.com,(678)555-6310,2583 Montreal Rd,Stone Mountain ,ga,30083,"Sep 26, 2026"
+C1317,Nhung,Iyer,nhung.iyer@gmail.com,470.555.3463,2387 Memorial Dr,Stone Mountain,GA,30083,23-May-2026
+C1501,Chinedu,King,chinedu.king@gmail.com,678.555.8034,1581 E Ponce de Leon Ave,Stone Mountain,GA,30083,2026-08-25
+C1185,Sofia,Asante,sofia.asante@att.net,(678) 555-1640,4577 N Indian Creek Dr,Clarkston,GA,30021-5593,19-Mar-2026
+C1192,MARY,SHARMA,mary.sharma@gmail.com,770 555 2380,1217 Jolly Ave,Decatur,GA,30030,2026-03-21
+C1562,Gita,Nguyen,gita.nguyen@gmail.com,(404)555-9922,6067 Rockbridge Rd,Tucker,GA,30084,2026-09-28
+,Joseph,Pierre,joseph.pierre@yahoo.com,(678) 555-6486,5789 Mountain Industrial Blvd,Clarkston,ga,30021,2026-05-21
+C1236,Imani,Rahimi,Imani.rahimi@gmail.com ,(770) 555-9274,3796 Idlewood Rd,Clarkston,GA,30021,2026-04-11
+C1449,Amanda,Wang,AMANDA.WANG@GMAIL.COM,678-555-0045,2997 Hambrick Rd,Stone Mountain,GA,30083,2026-07-25
+C1161,Jamal,Roberts,JAMAL.ROBERTS@ICLOUD.COM,7705557943,4475 Mountain Industrial Blvd,Decatur,Georgia,30030,2026-03-10
+C1601,James,Young,james.young@yahoo.com,6785554776,1798 Jolly Ave,Lilburn,ga,30047,"Oct 16, 2026"
+C1023,Juan,Ingram,juan.ingram79@outlook.com,404.555.3969,3486 Brockett Rd,Stone Mountain,ga,30083,"Jan 9, 2026"
+C1425,megan,girma,megan.girma@outlook.com,(770) 555-5147,695 Northern Ave,DECATUR,GA,30030,2026-07-15
+C1640,TAMIKA,RAMIREZ,Tamika.ramirez@att.net ,470 555 8112,189 Smoke Rise Trl,CLARKSTON,GA,30021-9670,"Nov 6, 2026"
+C1332,Meron,Joseph, meron.joseph@hotmail.com,(470) 555-3766,293 Rowland St,Decatur,GA ,30032-7778,06/03/26
+C1171,Jun,Osman,,678-555-7832,4899 Northern Ave,Stone Mountain,GA,30083,13-Mar-2026
+C1376,Efua,Perez,Efua.perez@yahoo.com ,1-678-555-6609,1689 Lawrenceville Hwy,Scottdale,GA,30079,2026-06-23
+C1231,Sarah,Morales,sarah.morales@gmail.com,470-555-8758,5598 Glendale Rd,Scottdale,GA,30079,"Apr 8, 2026"
+C1200,Ahmed,Evans,ahmed.evans@yahoo.com,+1 404 555 6865,5515 Lawrenceville Hwy,Stone Mountain,GA ,30083,3/24/2026
+C1072,Danielle,Torres,danielle.torres@yahoo.com,470 555 0609,6644 N Indian Creek Dr,Avondale Estates,GA,30002,2026-02-01
+C1221,Hussein,Okafor,hussein.okafor@att.net,678.555.4464,6822 Memorial Dr,Clarkston,Ga,30021,"Apr 3, 2026"
+,patricia,collins,patricia.collins@hotmail.com,,3245 Jolly Ave,Stone Mountain,GA,30083,2026-11-10
 ,,,,,,,,,
-C1008,Grace,Kim,,1-404-555-0107,2014 Brockett Rd,Stone Mountain,GA,30083,2026-08-01
-C1016,Olivia,Bennett,olivia.bennett@icloud.com,(404) 555-0115,1066 Montreal Rd,Clarkston,GA,30021,4/23/2026
-,Aisha,Mohammed,aisha.mohammed@yahoo.com,404.555.0102,871 N Indian Creek Dr,Avondale Estates,GA,30002,2026-05-05
-C1021,Daniel,Mbeki,daniel.mbeki@yahoo.com,(404)555-0120,1634 Rowland St,Clarkston,GA,30021,10/21/26
-C1002,James,Whitfield,JAMES.WHITFIELD@YAHOO.COM,404-555-0101,1612 Glendale Rd,Avondale Estates,GA ,30002,08/21/26
-C1001,maria,gonzalez,Maria.gonzalez@comcast.net ,1-404-555-0100,3914 N Indian Creek Dr,Decatur,Georgia,30030-8852,2026-09-28
-C1023,Thomas,Greene,thomas.greene@gmail.com,(404)555-0122,2794 Brockett Rd, tucker  ,GA,30084,"Jul 3, 2026"
-C1020,Rosa,Alvarez,rosa.alvarez@yahoo.com,(404)555-0119,103 Brockett Rd,Decatur,ga,30030,2026-10-10
-,andre,BAPTISTE,Andre.baptiste@yahoo.com ,1-404-555-0126,1362 Brockett Rd,Decatur,GA,30030,4/27/2026
-,Hannah,Brooks,hannah.brooks@outlook.com,(404) 555-0109,2682 Ponce de Leon Ave,Clarkston,Ga.,30021,9/10/2026
-C1012,emily,chen,emily.chen@icloud.com,(404) 555-0111,647 Church St, tucker  ,Georgia,30084,11/1/2026
-C1017,Ahmed,Yusuf,ahmed.yusuf@gmail.com,404.555.0116,590 N Indian Creek Dr,Clarkston,Ga.,30021,2026-08-06
-C1014,Fatima,Hassan,FATIMA.HASSAN@ICLOUD.COM,1-404-555-0113,698 Memorial Dr, decatur  ,Ga.,30030,"Nov 7, 2026"
-C1015,peter,deluca, peter.deluca@outlook.com,404.555.0114,2859 Market St,Scottdale,GA,30079,5/11/2026
-C1013,Marcus,Johnson,marcus.johnson@yahoo.com,(404) 555-0112,528 N Indian Creek Dr,Stone Mountain,GA ,30083,2026-07-23
-C1011,carlos,rivera,carlos.rivera@gmail.com,(404) 555-0110,4713 Market St,Clarkston,ga,30021,2026-07-04
-,KEVIN,THOMPSON,Kevin.thompson@yahoo.com ,4045550118,3534 Rowland St, scottdale  ,Ga.,30079,2026-02-13
+C1119,Darnell,Campbell,darnell.campbell@gmail.com,1-470-555-2324,200 Montreal Rd,Clarkston,Ga.,30021,02/16/26
+C1014,hamid,wong,hamid.wong@yahoo.com  ,1-770-555-7260,1551 N Indian Creek Dr,Lilburn,GA,30047,01/05/26
+C1325,lucia,brooks,lucia.brooks@outlook.com,(678) 555-9089,972 Rowland St,Clarkston,GA,30021-4648,5/28/2026
+C1021,Khadija,Hernandez,khadija.hernandez@yahoo.com,678.555.9485,821 Lakeside Dr,Clarkston,GA,30021,1/8/2026
+C1321,Wei,Reyes,WEI.REYES@GMAIL.COM,(770)555-9917,454 Mountain Industrial Blvd, stone mountain  ,Georgia,30083,26-May-2026
+C1266,hamid,sanchez,hamid.sanchez@outlook.com,678-555-9880,1803 E Ponce de Leon Ave, stone mountain  ,ga,30083-4512,23-Apr-2026
+C1414,aisha,young,aisha.young@att.net,678-555-2986,5141 Rowland St,Tucker,GA,30084-9441,2026-07-10
+C1094,DUC,CAMPBELL,duc.campbell@hotmail.com,678.555.8642,1514 Idlewood Rd,Clarkston,GA,30021,2026-02-07
+,Adam,Tesfaye, adam.tesfaye@yahoo.com,6785556356,695 Valley Brook Rd,Decatur,ga,30032,2026-01-14
+,Mary,Tran,mary.tran@yahoo.com,678 555 7307,6161 Rockbridge Rd,Stone Mountain,ga,30083,8-Oct-2026
+C1324,nadia,hill,nadia.hill@outlook.com,7705557177,3654 N Indian Creek Dr,Clarkston,GA,30021,2026-05-28
+C1165,Jessica,Tesfaye,JESSICA.TESFAYE@COMCAST.NET,678.555.6270,5260 Glendale Rd, stone mountain  ,GA,30083,11-Mar-2026
+C1591,MARIAM,VAN DYKE,mariam.vandyke@hotmail.com,+1 770 555 7389,2256 Church St,Tucker,GA,30084,10/12/2026
+C1615,Rahim,Hill,RAHIM.HILL@GMAIL.COM,(770) 555-0984,233 Memorial Dr,Clarkston,GA ,30021,20-Oct-2026
+C1159,khadija,wang,Khadija.wang@outlook.com ,(404) 555-7530,1014 Church St,Decatur,GA,30030,2026-03-08
+C1043,Hari,Hoang,Hari.hoang@yahoo.com ,4705554517,4909 Indian Creek Dr,Stone Mountain,GA,30083,1/16/2026
+C1303,Andre,Tamang, andre.tamang@icloud.com,770 555 5226,517 Church St,Stone Mountain,GA,30083,2026-05-17
+C1412,JAMAL,HERNANDEZ,jamal.hernandez@yahoo.com,678-555-3741,1145 Market St,Decatur,GA,30032,"Jul 10, 2026"
+C1110,Amina,Van Dyke,amina.vandyke@gmail.com,(404)555-7786,2694 Hambrick Rd,Scottdale,GA,30079,2026-02-14
+C1045,Sarah,Whitfield,SARAH.WHITFIELD@GMAIL.COM,4045556390,4738 Idlewood Rd,Clarkston,Ga.,30021,2026-01-18
+C1487,Nicole,Smith-Jones,NICOLE.SMITHJONES@YAHOO.COM,(470) 555-6384,1517 E Ponce de Leon Ave,Stone Mountain,GA,30083,"Aug 17, 2026"
+,Miguel,Sharma,miguel.sharma@icloud.com,,3285 Memorial Dr,Tucker,GA ,30084,03/03/26
+C1385,brandon,bekele,brandon.bekele@outlook.com,678-555-5336,807 Rockbridge Rd,Clarkston,GA,30021,6/27/2026
+C1370,Shanice,Whitfield,shanice.whitfield@yahoo.com,404.555.7408,199 Rowland St,Stone Mountain,GA,30083,2026-06-21
+C1202,SITA,DAVIS,sita.davis@icloud.com,(770) 555-0586,1701 Mountain Industrial Blvd,Lilburn,GA,30047,2026-03-25
+C1111,nathan,wright,nathan.wright@outlook.com,(678) 555-3528,4669 Northern Ave,Clarkston ,GA,30021,2/14/2026
+,jordan,reddy,jordan.reddy@gmail.com,1-404-555-5244,1580 Brockett Rd,DECATUR,Ga,30030,2026-07-07
+C1395,KAREN,CHEN,karen.chen@att.net,(404) 555-8600,1165 Valley Brook Rd,Decatur,GA,30032-4330,2026-07-03
+C1505,aaliyah,okonkwo, aaliyah.okonkwo@gmail.com,678-555-4554,4386 Mountain Industrial Blvd,TUCKER,ga,30084-5636,26-Aug-2026
+C1207,zachary,wright,zachary.wright@gmail.com,+1 470 555 4754,5552 E Ponce de Leon Ave,Clarkston,Ga.,30021-3139,3/26/2026
+C1170,Tesfaye,Asante,tesfaye.asante@att.net  ,(470)555-3155,2979 Smoke Rise Trl,Avondale Estates,GA,30002,2026-03-13
+C1475,Dawit,Cruz,dawit.cruz@yahoo.com,(470) 555-0334,3056 Market St,Lilburn,ga,30047,08/09/26
+C1664,Hoa,Hoang,hoa.hoang@outlook.com,(678) 555-5810,2655 Brockett Rd,Clarkston,GA,30021,2026-11-16
+C1233,NADIA,HAILE,nadia.haile@att.net,(770) 555-6958,4686 Church St,Decatur,GA,30030,"Apr 9, 2026"
+C1229,Grace,McKenzie,Grace.mckenzie@hotmail.com ,(678) 555-4919,1431 Hambrick Rd,Decatur,GA,30032,2026-04-08
+C1409,carlos,patel,carlos.patel@outlook.com,(770)555-8032,100 E Ponce de Leon Ave,Decatur,GA,30030,2026-07-09
+C1440,Duc,DeLuca,Duc.deluca@yahoo.com ,(470)555-9655,4190 N Indian Creek Dr,Tucker,GA,30084,2026-07-22
+C1566,Grace,Walker,grace.walker@gmail.com  ,(404)555-9848,6894 Rockbridge Rd,Decatur,GA ,30030,10/03/26
+C1514,Emily,Yamamoto,emily.yamamoto@outlook.com  ,678.555.5659,376 Rockbridge Rd,Stone Mountain,GA,30083,9/5/2026
+C1361,AALIYAH,KIM,aaliyah.kim@gmail.com,,2210 N Indian Creek Dr,Clarkston,GA,30021,2026-06-18
+C1586,esther,clark,esther.clark@outlook.com,1-770-555-1181,3946 Indian Creek Dr,Avondale Estates,GA ,30002,10/09/26
+,ngozi,evans,,(470) 555-4133,5226 Rockbridge Rd,Avondale Estates,GA,30002,"Mar 28, 2026"
+C1432,SITA,IYER,sita.iyer@icloud.com,+1 678 555 8797,1443 Mountain Industrial Blvd,Tucker,GA,30084-4232,7/16/2026
+C1058,Hannah,Eze,hannah.eze@gmail.com,+1 678 555 3363,3081 Glendale Rd,Stone Mountain,ga,30083-4989,01/24/26
+C1096,zainab,eze,zainab.eze@gmail.com  ,1-404-555-0504,2448 Hambrick Rd,Clarkston,GA,30021,"Feb 8, 2026"
+C1447,ANTHONY,ASANTE,anthony.asante@yahoo.com,470-555-9002,1452 Montreal Rd,Tucker,GA,30084,2026-07-25
+,Brandon,Allen,brandon.allen@att.net  ,,5683 Idlewood Rd,Stone Mountain,GA,30083,2026-05-12
+C1012,Abdi,Alvarez,abdi.alvarez@hotmail.com,6785559306,5646 Lawrenceville Hwy,Lilburn,GA,30047,2026-01-05
+,Imani,Young,,+1 470 555 2156,3256 Valley Brook Rd,Clarkston,GA,30021,2026-07-14
+C1174,JUAN,INGRAM,Juan.ingram@comcast.net ,4045551130,3180 Northern Ave,Tucker,GA,30084,3/15/2026
+C1248,John,O'Brien,John.obrien@gmail.com ,+1 678 555 4387,1653 Valley Brook Rd,Clarkston,ga,30021,17-Apr-2026
+C1652,EMEKA,MORENO,emeka.moreno@comcast.net,1-404-555-3504,2539 Northern Ave,Tucker,Ga.,30084-4271,11/12/2026
+C1482,Linda,Mohammed,linda.mohammed@yahoo.com,470-555-7378,3697 N Indian Creek Dr,Tucker,GA,30084,2026-08-14
+C1243,Ram,Yamamoto,ram.yamamoto@att.net,4045559482,4765 Glendale Rd,Stone Mountain,GA,30083,2026-04-15
+C1212,marcus,louis,marcus.louis@yahoo.com,4045559618,2442 Smoke Rise Trl,Clarkston,GA,30021,2026-04-01
+C1438,John,Mohammed,john.mohammed@gmail.com,(770) 555-3408,3032 Brockett Rd,Clarkston,GA,30021,2026-07-20
+C1048,Miguel,Choi,miguel.choi@gmail.com,770.555.7075,5995 Glendale Rd,Clarkston,GA,30021,19-Jan-2026
+C1685,SUN,RAMIREZ,SUN.RAMIREZ@GMAIL.COM,(770) 555-0749,5223 E Ponce de Leon Ave,Decatur,ga,30032-5277,2026-11-24
+C1402,Mariam,Johnson,mariam.johnson@gmail.com  ,4045552424,2233 Brockett Rd,Decatur,GA,30032,2026-07-05
+C1616,Valentina,Vu,valentina.vu@gmail.com,+1 678 555 2431,1730 Church St,Clarkston,GA,30021,10/20/2026
+C1035,laxmi,sharma,laxmi.sharma@gmail.com,1-770-555-5702,5984 Mountain Industrial Blvd,Clarkston,GA,30021,2026-01-13
+C1520,LUCIA,RIVERA,lucia.rivera@icloud.com  ,1-404-555-8344,2482 Church St,Clarkston,Ga.,30021,"Sep 7, 2026"
+C1647,Khadija,Scott,khadija.scott@gmail.com  ,404-555-7145,3293 Indian Creek Dr,Clarkston,Ga,30021-2505,11/10/2026
+C1127,duc,nwosu,Duc.nwosu@gmail.com ,+1 770 555 2300,3019 Montreal Rd,Clarkston,GA,30021,19-Feb-2026
+,Minh,Osman,minh.osman@outlook.com,404-555-7352,1102 Hambrick Rd,Clarkston,GA,30021,2026-02-25
+C1557,Linda,Vu,linda.vu@comcast.net,678.555.7388,3926 Northern Ave,Clarkston,GA,30021,2026-09-25
+C1641,DANIEL,BROOKS,DANIEL.BROOKS@YAHOO.COM,1-404-555-2623,548 Lawrenceville Hwy,Tucker,GA,30084-9670,2026-11-06
+C1535,Esther,Eze,esther.eze@gmail.com,470-555-4433,325 Mountain Industrial Blvd,AVONDALE ESTATES,GA,30002,"Sep 16, 2026"
+C1378,Zachary,Lopez,Zachary.lopez@outlook.com ,404 555 5067,1034 Rowland St,Lilburn,GA,30047,06/25/26
+C1093,minh,liu,minh.liu@gmail.com,(404) 555-5532,6345 Northern Ave,Tucker,GA,30084,"Feb 6, 2026"
+C1278,Kayla,Wright,,678-555-3720,2171 E Ponce de Leon Ave,Avondale Estates,GA ,30002,2026-05-02
+C1209,Sarah,Liu,,(770) 555-8607,453 E Ponce de Leon Ave,Decatur,GA,30030,27-Mar-2026
+C1536,christopher,jackson,christopher.jackson@yahoo.com  ,7705552404,6842 Rockbridge Rd,Clarkston,GA,30021,09/16/26
+C1310,Grace,Gonzalez,GRACE.GONZALEZ@GMAIL.COM,7705558962,3716 Glendale Rd,Lilburn,GA,30047,"May 20, 2026"
+C1390,Khadija,Jones,khadija.jones@gmail.com,1-678-555-0822,225 Jolly Ave,Avondale Estates,GA,30002-8097,2026-07-01
+C1408,fatima,cruz,fatima.cruz@hotmail.com,678-555-7612,6317 E Ponce de Leon Ave,Decatur,GA,30030,7/8/2026
+,Kwame,Pradhan,kwame.pradhan@outlook.com,,1328 Lawrenceville Hwy,Clarkston,Georgia,30021,7/27/2026
+C1473,Ji-woo,Morris,jiwoo.morris@gmail.com,(678) 555-7256,4099 Lakeside Dr,Clarkston,GA,30021,2026-08-07
+C1341,Hui,Ramirez,hui.ramirez@att.net,470 555 9440,667 Northern Ave,Scottdale,Ga,30079,9-Jun-2026
+C1331,Lauren,Taylor,lauren.taylor@gmail.com,(770)555-8371,6934 Glendale Rd,Scottdale,GA,30079,"Jun 2, 2026"
+C1488,Diego,Rivera,diego.rivera@gmail.com,6785552390,1010 Northern Ave,Clarkston,GA ,30021,2026-08-17
+C1279,Chinedu,LeBlanc,Chinedu.leblanc@yahoo.com ,(470) 555-2703,2962 Valley Brook Rd,Clarkston,GA,30021,3-May-2026
+C1587,Aisha,Stewart,aisha.stewart@gmail.com,(404) 555-2267,162 Church St,Clarkston,GA,30021,10/9/2026
+C1567,shanice,allen,Shanice.allen@gmail.com ,,5201 Indian Creek Dr,Clarkston,Ga,30021,2026-10-03
+C1661,AMANDA,ASANTE,amanda.asante@comcast.net,404 555 3756,6599 Memorial Dr, stone mountain  ,GA,30083,2026-11-15
+,Shanice,Whitfield,,+1 404 555 7408,199 Rowland St,Stone Mountain,GA,30083,2026-06-21
+C1189,Ram,Jean-Baptiste,ram.jean-baptiste72@outlook.com  ,(470) 555-5481,6893 Memorial Dr,Tucker,GA ,30084,2026-03-20
+C1618,NICOLE,YAMAMOTO,nicole.yamamoto@gmail.com,(678) 555-7966,5613 Rowland St,Stone Mountain,Ga,30083,10/21/26
+C1290,Thomas,Sanchez,thomas.sanchez@yahoo.com,(404) 555-6859,499 Valley Brook Rd,Stone Mountain,Ga,30083-4179,2026-05-10
+C1508,Farida,Davis,farida.davis@outlook.com,1-678-555-2366,3996 Memorial Dr,Clarkston,ga,30021,2026-09-01
+C1366,terrence,scott,terrence.scott@gmail.com,(770) 555-5318,6647 Brockett Rd,Stone Mountain,GA,30083,20-Jun-2026
+C1579,Thuy,Garcia-Lopez,,404 555 0680,5205 Glendale Rd,Tucker,GA,30084,2026-10-07
+C1605,seo-yeon,pham,seoyeon.pham@yahoo.com,770-555-0060,4553 Hambrick Rd,Clarkston,Georgia,30021,2026-10-16
+C1386,KEISHA,PARK, keisha.park@yahoo.com,4705554504,5957 Church St,Decatur,GA,30030,2026-06-28
+C1274,Fatima,Abebe,fatima.abebe@icloud.com  ,678 555 9869,832 Smoke Rise Trl,Tucker,Ga,30084,04/28/26
+C1040,David,Liu,david.liu@gmail.com,404 555 7636,648 Mountain Industrial Blvd,Stone Mountain,GA,30083,2026-01-15
+C1124,Selam,Baker,selam.baker@comcast.net,+1 470 555 2871,4238 Mountain Industrial Blvd,Stone Mountain,GA,30083,02/18/26
+C1097,YAN,WALKER,yan.walker@att.net,(470) 555-9283,2590 Memorial Dr,Decatur,GA,30032,2026-02-09
+C1503,Yuki,Wang,yuki.wang@comcast.net,678-555-5671,2953 Lawrenceville Hwy,Lilburn,ga,30047,8/25/2026
+C1411,Christopher,Bekele,christopher.bekele@yahoo.com,404-555-5410,785 Lakeside Dr,Decatur,GA,30030,7/9/2026
+,MERON,MORENO,meron.moreno@yahoo.com,,227 Church St,Clarkston,Ga.,30021,7/16/2026
+C1471,DeShawn,Hernandez,Deshawn.hernandez@icloud.com ,(404) 555-6270,575 E Ponce de Leon Ave,Avondale Estates,GA,30002,"Aug 6, 2026"
+C1287,Juan,Zhang,juan.zhang@outlook.com,470-555-4372,3251 N Indian Creek Dr,Tucker,Ga.,30084,2026-05-08
+C1095,Sita,Allen,sita.allen@gmail.com,404.555.1210,3169 Northern Ave,Decatur,GA,30032,2026-02-07
+C1022,Efua,Eze,efua.eze@outlook.com,470 555 4635,6258 E Ponce de Leon Ave,Tucker,GA,30084,2026-01-08
+C1394,Layla,Hernandez,Layla.hernandez@gmail.com ,(770) 555-4464,6335 Valley Brook Rd, stone mountain  ,GA,30083,2-Jul-2026
+C1271,Brittany,Martinez,,(404) 555-3933,2010 Market St,CLARKSTON,GA,30021,"Apr 27, 2026"
+C1191,omar,htoo,Omar.htoo@outlook.com ,404 555 8711,446 Glendale Rd,Scottdale,GA,30079,03/21/26
+C1083,Keisha,Cruz,keisha.cruz@att.net,(678) 555-1973,4721 E Ponce de Leon Ave,Scottdale,Georgia,30079,4-Feb-2026
+,JUN,PHAM,jun.pham@att.net,(770) 555-2349,725 Rowland St,Lilburn,GA,30047,"May 20, 2026"
+C1375,luis,bennett,luis.bennett@outlook.com,470.555.9261,5882 Memorial Dr,Tucker,Georgia,30084,23-Jun-2026
+C1407,jordan,reddy,jordan.reddy@gmail.com,404 555 5244,1580 Brockett Rd,Decatur,GA,30030,07/07/26
+C1329,Dawit,O'Neal,dawit.oneal@att.net,(678) 555-6956,3968 Brockett Rd,Tucker,GA,30084,2026-06-02
+C1038,Sita,Harris,sita.harris@gmail.com,1-470-555-0650,1090 Mountain Industrial Blvd,Lilburn,GA,30047,2026-01-14
+C1462,Nicole,Tanaka,nicole.tanaka@gmail.com,770 555 8185,989 E Ponce de Leon Ave,Tucker,GA,30084,07/28/26
+C1653,Anthony,Ibrahim,anthony.ibrahim@icloud.com,678 555 2227,991 Lawrenceville Hwy,Scottdale,GA,30079,2026-11-12
+C1599,Aisha,McDonald,aisha.mcdonald@gmail.com,(678) 555-5766,5498 Jolly Ave,Stone Mountain,Ga,30083,2026-10-15
+C1610,Mateo,Liu,mateo.liu@gmail.com,770.555.8064,1794 Brockett Rd,Clarkston,ga,30021,10/18/2026
+C1675,Jose,Abdullahi, jose.abdullahi@comcast.net,(678)555-4964,144 Market St,Decatur,GA,30032,21-Nov-2026
+C1529,Min-jun,Rahimi,minjun.rahimi@yahoo.com,470 555 0677,5964 Memorial Dr,Decatur,GA,30032,2026-09-11
+,hser,thompson,hser.thompson@outlook.com,470.555.4693,5569 Rockbridge Rd,Clarkston,GA,30021,2026-10-16
+C1054,Brandon,Le,brandon.le@yahoo.com,(470) 555-2057,4572 Smoke Rise Trl,Decatur,GA,30030,01/22/26
+C1199,Laxmi,Asante,,678-555-0959,4625 Mountain Industrial Blvd,Lilburn,GA,30047,2026-03-23
+C1015,Tyler,Eze,tyler.eze@comcast.net,1-678-555-3311,4114 Rowland St,Lilburn,ga,30047,2026-01-06
+C1580,ebony,reyes, ebony.reyes@hotmail.com,(470) 555-8403,3935 N Indian Creek Dr,Avondale Estates,GA,30002-4543,7-Oct-2026
+,Jennifer,Okonkwo,,404-555-6861,3403 N Indian Creek Dr,Tucker,GA,30084,4/8/2026
+C1205,diego,say, diego.say@outlook.com,(470) 555-3098,1586 Memorial Dr,Decatur,GA,30030,2026-03-26
+C1606,Hser,Thompson,hser.thompson@outlook.com,(470) 555-4693,5569 Rockbridge Rd,Clarkston,Georgia,30021,2026-10-16
+C1163,HARI,HERNANDEZ, hari.hernandez@gmail.com,470.555.0806,5239 Mountain Industrial Blvd,Stone Mountain,GA,30083,2026-03-10
 ,,,,,,,,,
-C1025,WILLIAM,CARTER,WILLIAM.CARTER@COMCAST.NET,(404) 555-0124,3120 Indian Creek Dr, clarkston  ,GA,30021,"Oct 15, 2026"
-C1003,Aisha,Mohammed, aisha.mohammed@yahoo.com,+1 404 555 0102,871 N Indian Creek Dr,Avondale Estates,GA,30002,2026-05-05
-C1030,beth,ingram,beth.ingram@gmail.com,+1 404 555 0129,993 Church St,Clarkston,GA ,30021,2026-09-09
-C1009,David,Patel,DAVID.PATEL@GMAIL.COM,404.555.0108,3846 Brockett Rd,Scottdale,GA,30079-8967,7/18/2026
-C1004,TRAN,NGUYEN,tran.nguyen@comcast.net,4045550103,443 Memorial Dr, clarkston  ,GA,30021,"Jul 15, 2026"
-C1007,Samuel,Okafor,Samuel.okafor@gmail.com ,1-404-555-0106,3900 Indian Creek Dr,Avondale Estates,Georgia,30002-2893,2026-08-19
-C1019,Kevin,Thompson,kevin.thompson@yahoo.com,(404) 555-0118,3534 Rowland St,Scottdale,GA,30079,2026-02-13
+C1068,ngozi,scott,ngozi.scott@yahoo.com,470.555.2995,4360 Smoke Rise Trl,Tucker,ga,30084,28-Jan-2026
+C1486,Shanice,Mitchell,shanice.mitchell@gmail.com,(678) 555-0255,688 Rockbridge Rd,Scottdale,Ga.,30079,16-Aug-2026
+C1328,ji-woo,ahmed, jiwoo.ahmed@hotmail.com,1-404-555-3894,240 Market St,Lilburn,GA ,30047,6/2/2026
+C1522,TRAN,MBEKI,tran.mbeki@outlook.com,(470) 555-1360,6109 Lakeside Dr,Decatur,GA,30030,2026-09-08
+C1225,Sarah,Bekele,sarah.bekele@att.net,678.555.1104,1250 Idlewood Rd,Stone Mountain,Ga,30083,6-Apr-2026
+C1299,abdi,cruz,abdi.cruz@yahoo.com,470 555 1538,942 Brockett Rd,Lilburn,GA,30047,2026-05-15
+C1521,lucia,dinapoli,lucia.dinapoli@outlook.com  ,(404) 555-5601,1805 E Ponce de Leon Ave,Clarkston,GA,30021-8973,2026-09-07
+C1251,sofia,sanchez,sofia.sanchez@gmail.com,(678) 555-1253,177 Idlewood Rd,Decatur ,Ga.,30030,2026-04-18
+C1089,Jun,Garcia-Lopez,jun.garcialopez@outlook.com,470.555.9403,1193 Market St,Decatur,GA,30032,02/05/26
+C1319,Omar,Wright,omar.wright@outlook.com,404 555 7310,6666 Church St,Clarkston,GA ,30021,"May 25, 2026"
+C1071,MIN-JUN,LE,Minjun.le@yahoo.com ,(770) 555-1731,5279 Rowland St,Stone Mountain,GA,30083,02/01/26
+C1027,olivia,gonzalez,olivia.gonzalez@hotmail.com,(470)555-4899,3975 Hambrick Rd,CLARKSTON,Georgia,30021-5420,01/10/26
+C1078,omar,campbell, omar.campbell@yahoo.com,(770) 555-7444,353 Memorial Dr,Stone Mountain,GA,30083,2-Feb-2026
+C1090,AISHA,CHEN,aisha.chen@outlook.com,770.555.5816,5222 Rockbridge Rd,Tucker,Ga,30084,02/06/26
+,,,,,,,,,
+,Olivia,Gonzalez,Olivia.gonzalez@hotmail.com ,,3975 Hambrick Rd,Clarkston,GA,30021,1/10/2026
+C1108,Andrea,Wang,andrea.wang@comcast.net,+1 470 555 4663,900 Mountain Industrial Blvd,Clarkston,GA,30021,2026-02-14
+C1077,Omar,Liu,Omar.liu@yahoo.com ,(470) 555-2886,154 Montreal Rd,Stone Mountain,GA,30083-4300,02/02/26
+C1372,LUIS,TRAN,,4045559753,1296 Church St,Tucker,Ga.,30084,2026-06-22
+C1650,Gita,Clark,gita.clark@gmail.com,404-555-8298,3899 Brockett Rd,Tucker,Georgia,30084,2026-11-11
+C1670,Kofi,Htoo,kofi.htoo@yahoo.com  ,4705556330,2003 Smoke Rise Trl,CLARKSTON,GA,30021,11/19/2026
+C1472,Pierre,Baptiste,pierre.baptiste@comcast.net  ,4045555476,6996 Church St,Clarkston,Ga,30021-4023,08/07/26
+C1226,Fatima,Osman,fatima.osman@yahoo.com,470.555.7702,2191 Montreal Rd,Stone Mountain,GA,30083,2026-04-06
+,SOFIA,IYER,sofia.iyer@gmail.com,1-678-555-6994,1148 Church St,Tucker,GA,30084-6929,3/5/2026
+C1301,Malik,Jackson,Malik.jackson@outlook.com ,470 555 5658,5990 Church St,Stone Mountain,GA,30083,2026-05-16
+C1598,Mei,Thompson,mei.thompson@att.net,1-678-555-6762,3055 Hambrick Rd, decatur  ,GA,30030,"Oct 15, 2026"
+C1297,zainab,nwosu,zainab.nwosu@icloud.com,470-555-5775,5612 Lawrenceville Hwy,Tucker,ga,30084,"May 14, 2026"
+C1662,Claudette,Baker,Claudette.baker@gmail.com ,678-555-9383,5275 Memorial Dr, tucker  ,GA,30084,2026-11-16
+C1596,Jose,Gurung,jose.gurung@icloud.com,(770) 555-6383,3751 Rowland St,Clarkston,GA,30021-3647,10/14/2026
+C1497,peter,alvarez,peter.alvarez@icloud.com,6785555908,6769 Hambrick Rd,Clarkston,GA ,30021,8/24/2026
+C1355,Ngozi,Bennett,ngozi.bennett@gmail.com,(678) 555-5590,3856 Idlewood Rd,Tucker,GA,30084,2026-06-15
+C1273,Cedric,Van Dyke,cedric.vandyke@gmail.com,(770) 555-7398,4956 Lawrenceville Hwy,Stone Mountain,GA,30083,2026-04-28
+C1600,Jennifer,Dang, jennifer.dang@outlook.com,6785550644,539 Market St,Stone Mountain,ga,30083,10/16/26
+C1649,Hannah,Young,hannah.young@yahoo.com,770 555 1434,869 Lakeside Dr,Stone Mountain,GA,30083,2026-11-11
+C1690,Karen,Sharma,KAREN.SHARMA@YAHOO.COM,1-770-555-8130,2343 Church St,TUCKER,GA,30084,2026-11-25
+C1164,Emeka,Ramirez,emeka.ramirez@gmail.com,,4992 Montreal Rd,Tucker,Ga.,30084,03/11/26
+C1327,Ebony,Nelson,ebony.nelson@gmail.com  ,470 555 5202,5818 Lawrenceville Hwy,Stone Mountain,Georgia,30083,6/2/2026
+C1133,omar,rivera,omar.rivera@outlook.com,(678) 555-5330,3757 Church St,Tucker,GA,30084,2026-02-24
+C1494,Naw,Petrov,naw.petrov@hotmail.com,(470) 555-2341,2428 Idlewood Rd,Tucker,GA ,30084,23-Aug-2026
+C1235,Tyler,Rodriguez,tyler.rodriguez@att.net,4705551704,6126 Montreal Rd,Stone Mountain,ga,30083,04/11/26
+,Christopher,Jackson,christopher.jackson@yahoo.com  ,7705552404,6842 Rockbridge Rd,Clarkston,Ga,30021,9/16/2026
+C1483,ZAINAB,CHOI,zainab.choi@gmail.com,+1 770 555 7628,1628 Glendale Rd,Clarkston,GA,30021,2026-08-14
+C1076,BETH,ALLEN,BETH.ALLEN@GMAIL.COM,404 555 8548,4925 Rockbridge Rd,Clarkston,GA,30021,2-Feb-2026
+C1056,Imani,Lopez,imani.lopez@gmail.com  ,4705551079,1932 Montreal Rd,Clarkston,Ga.,30021,2026-01-23
+C1550,David,Lindqvist,david.lindqvist@comcast.net,470.555.4901,731 Indian Creek Dr,Decatur,GA,30032,2026-09-24
+C1507,Rachel,Jackson,rachel.jackson@gmail.com,1-470-555-4581,2810 Montreal Rd,Decatur,GA ,30032,2026-08-28
+C1024,Claudette,Smith, claudette.smith@gmail.com,(470) 555-6265,1577 Lawrenceville Hwy,Clarkston,GA,30021,01/09/26
+C1032,Hiroshi,Rai,hiroshi.rai@yahoo.com,1-470-555-7881,4235 Indian Creek Dr,Stone Mountain,Ga,30083,"Jan 13, 2026"
+C1176,JAMES,CARTER, james.carter@att.net,(404) 555-9989,4569 Lakeside Dr,Stone Mountain,GA,30083,2026-03-15
+C1084,Hiroshi,Osman,hiroshi.osman@yahoo.com,(678)555-8664,5683 Smoke Rise Trl,Stone Mountain,GA,30083,5-Feb-2026
+C1323,Ji-woo,Jones, jiwoo.jones@gmail.com,678 555 9418,2988 Market St,Tucker,GA,30084,"May 27, 2026"
+C1518,LATOYA,MCKENZIE,LATOYA.MCKENZIE@GMAIL.COM,470-555-1461,3785 Valley Brook Rd, clarkston  ,GA,30021,2026-09-07
+C1001,GRACE,THOMPSON,grace.thompson@hotmail.com  ,(678) 555-1150,1217 Memorial Dr,Stone Mountain,GA,30083,01/01/26
+C1696,Laxmi,Mensah,laxmi.mensah@outlook.com,(470) 555-2160,2923 Jolly Ave,Decatur,GA,30030,"Nov 26, 2026"
+C1506,HUI,SCOTT,HUI.SCOTT@HOTMAIL.COM,4705555080,2563 Valley Brook Rd,Clarkston,Ga.,30021-7816,8/27/2026
+C1028,MALIK,TAYLOR,malik.taylor@yahoo.com,(678) 555-3286,5481 Valley Brook Rd,Clarkston,GA,30021,2026-01-10
+C1139,Shirin,Nelson,Shirin.nelson@gmail.com ,678 555 3441,1343 Lakeside Dr,Decatur,GA,30032,28-Feb-2026
+C1669,Rachel,Perez,rachel.perez@outlook.com,678 555 6636,6842 Indian Creek Dr,Tucker ,GA,30084-2729,2026-11-18
+,Ali,Jackson,ali.jackson@comcast.net,(770)555-7934,3673 Northern Ave,Stone Mountain,GA,30083-9569,2026-08-18
+C1019,Marcus,King,marcus.king@yahoo.com,,2792 Lakeside Dr,DECATUR,GA,30030,2026-01-07
+C1658,KEVIN,MILLER,kevin.miller@gmail.com,(770) 555-6505,569 Smoke Rise Trl,DECATUR,GA,30030-6175,"Nov 13, 2026"
+C1531,Dawit,Jackson,Dawit.jackson@gmail.com ,(470) 555-4756,2579 Montreal Rd,Clarkston,Georgia,30021,09/12/26
+C1066,Arjun,Nwosu,arjun.nwosu@att.net,404 555 3984,4697 Mountain Industrial Blvd, decatur  ,GA,30030,27-Jan-2026
+C1305,Mariam,Alvarez,mariam.alvarez@comcast.net,(404) 555-4498,6264 Rockbridge Rd,Stone Mountain,GA,30083,2026-05-17
+C1029,selam,asante,selam.asante@yahoo.com,(678) 555-5569,836 Glendale Rd,Tucker,GA,30084,2026-01-11
+C1351,Seo-yeon,Gurung,SEOYEON.GURUNG@COMCAST.NET,(470) 555-4008,5336 Market St,Decatur,Georgia,30030,2026-06-13
+C1477,Aisha,Nelson,aisha.nelson@gmail.com,(470) 555-2852,2261 Smoke Rise Trl,Clarkston,GA ,30021,"Aug 10, 2026"
+C1350,BRITTANY,LEWIS,brittany.lewis@gmail.com,470 555 5241,3620 Valley Brook Rd,Clarkston,GA,30021,12-Jun-2026
+C1300,Stephanie,Brooks,stephanie.brooks@yahoo.com,678 555 4756,6181 Indian Creek Dr,Decatur,GA ,30030,2026-05-16
+C1642,Stephanie,Adhikari, stephanie.adhikari@yahoo.com,(770) 555-3292,5759 Rockbridge Rd,Tucker,GA,30084,11/7/2026
+C1017,William,Roberts,WILLIAM.ROBERTS@YAHOO.COM,4045559575,5557 E Ponce de Leon Ave, clarkston  ,GA,30021,2026-01-07
+C1387,john,leblanc,John.leblanc@gmail.com ,(404) 555-6685,2774 E Ponce de Leon Ave,Clarkston,GA,30021,6/28/2026
+C1397,LUIS,OKAFOR,luis.okafor@outlook.com  ,(404) 555-5539,6018 Memorial Dr,Clarkston,GA ,30021,7/4/2026
+C1173,Hussein,MacArthur, hussein.macarthur@outlook.com,+1 404 555 3512,5207 Smoke Rise Trl,Decatur,GA,30030,14-Mar-2026
+C1490,Naw,Kang,naw.kang@icloud.com,1-678-555-1051,1211 Montreal Rd,Avondale Estates,GA,30002,2026-08-20
+C1502,Megan,Campbell,MEGAN.CAMPBELL@OUTLOOK.COM,7705558011,1812 Memorial Dr,Scottdale,GA,30079,2026-08-25
+C1526,JUAN,CHOI,juan.choi@gmail.com,(770) 555-5583,2787 Brockett Rd,Scottdale,GA ,30079,9-Sep-2026
+C1343,Jennifer,Williams,jennifer.williams@hotmail.com,1-470-555-0889,4481 Brockett Rd,Tucker,GA,30084,2026-06-10
+C1241,Meron,Haile,meron.haile@hotmail.com,1-770-555-1887,5752 Lakeside Dr,Stone Mountain,GA,30083-6037,2026-04-14
+C1614,andrea,harris,andrea.harris@outlook.com,(678)555-6518,5266 Brockett Rd,Decatur,GA,30032-7189,2026-10-20
+C1588,Jennifer,Abebe,jennifer.abebe@yahoo.com,770-555-8578,4962 N Indian Creek Dr,Stone Mountain,Ga,30083,10/11/2026
+C1137,Priya,Perez,priya.perez@gmail.com,4045557069,3954 Smoke Rise Trl,Decatur,GA,30032-9944,2026-02-27
+C1433,Hamid,Hassan,hamid.hassan@gmail.com,1-770-555-3130,3158 Memorial Dr,Tucker,GA,30084-2751,2026-07-19
+C1258,Aaliyah,Stewart,aaliyah.stewart@outlook.com,+1 678 555 9315,6808 Idlewood Rd,Tucker,GA,30084,04/21/26
+C1256,Pierre,Okonkwo,pierre.okonkwo@yahoo.com,(678)555-0909,2560 Hambrick Rd, decatur  ,ga,30032,2026-04-20
+C1470,Jun,Bekele,jun.bekele@yahoo.com,(404)555-9707,1417 Rockbridge Rd,Decatur,Ga,30032,2026-08-06
+C1410,William,Abdullahi,william.abdullahi@icloud.com,+1 678 555 3302,325 N Indian Creek Dr,Tucker,GA ,30084,2026-07-09
+C1082,Mariam,King,mariam.king@icloud.com,+1 770 555 5327,6008 Valley Brook Rd,Avondale Estates,Ga.,30002,2/4/2026
+C1578,Arjun,Tanaka,arjun.tanaka@outlook.com,470.555.9811,3962 E Ponce de Leon Ave,Decatur,Georgia,30032,"Oct 7, 2026"
+C1288,Shanice,Abdullahi,shanice.abdullahi@icloud.com,678 555 6594,4909 Lawrenceville Hwy,Decatur,ga,30030-8901,05/09/26
+C1075,pierre,smith,pierre.smith@gmail.com,(678) 555-1466,6144 Smoke Rise Trl, clarkston  ,GA,30021,"Feb 2, 2026"
+C1260,minh,hosseini,minh.hosseini@gmail.com,(770) 555-5728,631 Glendale Rd,Clarkston,GA,30021,22-Apr-2026
+C1220,nhung,scott, nhung.scott@hotmail.com,1-770-555-0926,5340 Valley Brook Rd,Tucker,Georgia,30084,"Apr 3, 2026"
+C1648,patricia,collins,patricia.collins@hotmail.com,(678) 555-0081,3245 Jolly Ave,Stone Mountain,GA,30083,10-Nov-2026
+C1360,Christopher,Desir,CHRISTOPHER.DESIR@ICLOUD.COM,770 555 7219,1336 Hambrick Rd,LILBURN,GA,30047,18-Jun-2026
+C1047,Omar,Mohammed,omar.mohammed@gmail.com,+1 470 555 8913,6068 Market St,Tucker,GA,30084,2026-01-19
+C1573,Karen,Karimi,karen.karimi@gmail.com,(470)555-4273,5148 Lawrenceville Hwy,Stone Mountain,Ga,30083,10/05/26
+C1117,abdi,mitchell,abdi.mitchell@yahoo.com,(470) 555-8873,5653 Indian Creek Dr,Stone Mountain,GA,30083,2026-02-16
+C1004,MARY,JUNG,Mary.jung@icloud.com ,(770) 555-2374,2808 Mountain Industrial Blvd,Stone Mountain,GA,30083,2-Jan-2026
+C1269,DESHAWN,SCOTT,deshawn.scott@hotmail.com,(404) 555-4173,1612 Market St,Clarkston,GA,30021,04/26/26
+,Jamal,Hassan, jamal.hassan@gmail.com,,175 E Ponce de Leon Ave,Clarkston,GA ,30021-1574,2026-08-05
+C1250,PATRICIA,PEREZ, patricia.perez@yahoo.com,770.555.7857,3227 Jolly Ave,Stone Mountain,Georgia,30083,4/17/2026
+C1611,Megan,Torres,megan.torres@gmail.com,(404) 555-9762,5349 Memorial Dr,Decatur,Georgia,30032,19-Oct-2026
+C1122,Kevin,Brown, kevin.brown@outlook.com,(404) 555-5433,1859 Mountain Industrial Blvd,Clarkston,Ga.,30021,2/17/2026
+,Amina,DiNapoli,,4045551639,2481 Brockett Rd,Stone Mountain,GA,30083-9609,"Apr 15, 2026"
+C1239,Aaliyah,Lopez,AALIYAH.LOPEZ@COMCAST.NET,404 555 5799,277 E Ponce de Leon Ave,Stone Mountain ,Georgia,30083,04/12/26
+C1121,jose,bekele,jose.bekele@hotmail.com,4045552522,6441 Valley Brook Rd,Avondale Estates,GA,30002,2026-02-17
+C1572,zachary,asante,zachary.asante@gmail.com,1-404-555-8345,2202 Northern Ave,Decatur,Ga.,30030,2026-10-05
+C1346,Yan,Abdullahi,yan.abdullahi@comcast.net,(404)555-3629,4666 Glendale Rd, clarkston  ,GA,30021,2026-06-10
+,,,,,,,,,
+C1511,Robert,Ramirez,robert.ramirez@yahoo.com,1-678-555-5337,2690 Indian Creek Dr,Stone Mountain,Georgia,30083,2026-09-02
+,sun,ibrahim,,470-555-9465,6979 Rowland St,Tucker,GA,30084,"Sep 20, 2026"
+C1140,Ana,Brooks,ana.brooks@gmail.com,(470) 555-0205,2050 Brockett Rd,Stone Mountain,GA ,30083,02/28/26
+,Grace,Walker,grace.walker@gmail.com,1-404-555-9848,6894 Rockbridge Rd,Decatur,GA,30030,10/03/26
+C1247,JEAN,SMITH, jean.smith@icloud.com,+1 470 555 6107,6280 Hambrick Rd,Decatur,GA,30030,04/17/26
+C1691,Nadia,Choi,,770.555.8479,3043 Rowland St,Avondale Estates,GA,30002,11/25/2026
+C1568,AMANDA,MOHAMMED,amanda.mohammed@yahoo.com,(678) 555-1476,6541 Jolly Ave,Clarkston,GA,30021-1414,2026-10-04
+C1686,Duc,Young,duc.young@yahoo.com,770.555.4710,3060 Market St,Clarkston,GA,30021,"Nov 24, 2026"
+C1698,Rosa,Brown,rosa.brown@gmail.com,+1 470 555 0287,5715 Idlewood Rd,Decatur,GA,30030,"Nov 28, 2026"
+C1030,Justin,Campbell,justin.campbell@gmail.com,(770) 555-3909,4410 Montreal Rd,Decatur,GA,30030,12-Jan-2026
+C1363,MARIA,O'NEAL,maria.oneal@gmail.com,(678) 555-2526,2504 E Ponce de Leon Ave,Decatur,Ga.,30030,06/19/26
+C1519,Lucia,Lee, lucia.lee@yahoo.com,(470) 555-9012,1906 Brockett Rd,Clarkston,GA,30021-4952,09/07/26
+C1342,LAYLA,JEAN-BAPTISTE,layla.jeanbaptiste@comcast.net  ,(470) 555-5630,6335 Jolly Ave, decatur  ,Georgia,30030,"Jun 10, 2026"
+C1050,JEAN,CHEN,jean.chen@comcast.net,(404) 555-1458,4876 Lakeside Dr,Lilburn,GA,30047-2445,1/20/2026
+C1547,Efua,Say,efua.say@gmail.com,770-555-3943,3605 Indian Creek Dr,Scottdale,GA,30079,2026-09-23
+C1474,EMILY,ALVAREZ,emily.alvarez@gmail.com  ,470-555-1353,4849 Lawrenceville Hwy,Clarkston,GA,30021,8/7/2026
+C1298,Bishnu,Collins,BISHNU.COLLINS@GMAIL.COM,7705554292,1668 Idlewood Rd,Decatur ,GA,30032,2026-05-15
+C1034,Aisha,Karimi,aisha.karimi@outlook.com,404-555-5024,5569 Valley Brook Rd,Clarkston,GA ,30021,2026-01-13
+C1639,nathan,louis,nathan.louis@yahoo.com,678 555 7200,5213 Lakeside Dr,Tucker,GA,30084-7999,11/5/2026
+C1430,Anjali,Petrov,anjali.petrov@yahoo.com,770-555-2181,3478 N Indian Creek Dr,Stone Mountain,ga,30083,2026-07-16
+C1571,rahim,osman,rahim.osman@gmail.com,(678) 555-6738,1057 N Indian Creek Dr, stone mountain  ,GA,30083,5-Oct-2026
+C1545,Dawit,Greene,DAWIT.GREENE@OUTLOOK.COM,+1 470 555 3635,6679 Hambrick Rd,Stone Mountain,GA,30083,21-Sep-2026
+C1687,naw,nwosu,NAW.NWOSU@OUTLOOK.COM,678.555.2072,4118 Church St,Decatur,GA,30030,2026-11-24
+,William,Le,william.le@outlook.com,1-470-555-7875,6229 Jolly Ave, clarkston  ,Georgia,30021,4-Apr-2026
+C1498,Adam,Lopez,Adam.lopez@yahoo.com ,+1 470 555 4424,3268 Idlewood Rd,Clarkston,GA,30021,24-Aug-2026
+C1496,ali,martinez,Ali.martinez@yahoo.com ,(770) 555-4410,2491 Lakeside Dr, decatur  ,GA,30032,23-Aug-2026
+C1314,JOSEPH,MORENO,joseph.moreno@att.net,(678)555-4489,307 Indian Creek Dr,Decatur,Ga,30030-5827,"May 22, 2026"
+C1246,TRAN,SHARMA,tran.sharma@outlook.com,(770) 555-0036,1841 Mountain Industrial Blvd,Stone Mountain,Ga.,30083,"Apr 16, 2026"
+C1513,Khadija,Williams,khadija.williams@gmail.com,(770)555-1568,1385 Northern Ave,Decatur ,GA,30030,2026-09-04
+C1424,imani,young,imani.young@outlook.com,470.555.2156,3256 Valley Brook Rd,Clarkston,GA ,30021,2026-07-14
+C1118,Malik,O'Neal,malik.oneal@gmail.com,7705553913,4628 Rockbridge Rd,Lilburn,GA,30047,16-Feb-2026
+C1322,claudette,singh,claudette.singh@yahoo.com,4045557231,3876 Hambrick Rd,Tucker,GA,30084,27-May-2026
+C1628,Farida,Okafor,farida.okafor@att.net,(770) 555-7408,2551 Rowland St,Scottdale,Georgia,30079,2026-10-26
+C1336,brandon,de la cruz,BRANDON.DELACRUZ@YAHOO.COM,(404) 555-8457,2473 Hambrick Rd,Stone Mountain,ga,30083,6/6/2026
+C1230,jennifer,okonkwo,jennifer.okonkwo@gmail.com,(404) 555-6861,3403 N Indian Creek Dr,Tucker,GA,30084,2026-04-08
+C1523,malik,paw,malik.paw@yahoo.com,(404) 555-4738,5804 Market St,Decatur,GA,30030,2026-09-09
+C1113,latoya,roberts,latoya.roberts@hotmail.com,(470) 555-3160,2128 Montreal Rd,Clarkston,GA,30021,2026-02-15
+C1416,Michael,Okonkwo,michael.okonkwo@att.net,404.555.3542,1598 Church St,Avondale Estates,GA,30002-6089,2026-07-11
+C1238,Camila,Thompson,camila.thompson@yahoo.com,(470) 555-7691,5178 Hambrick Rd,Clarkston,GA,30021,04/12/26
+C1151,Priya,Collins,priya.collins@yahoo.com,1-770-555-4130,3783 Idlewood Rd,Clarkston,Georgia,30021-9873,3/3/2026
+C1091,naw,haile,naw.haile@outlook.com,404 555 8574,135 Rockbridge Rd,Stone Mountain ,GA,30083,6-Feb-2026
+C1016,latoya,paw,latoya.paw@yahoo.com,+1 470 555 1007,3497 Glendale Rd,Clarkston,GA ,30021,6-Jan-2026
+C1253,David,Rivera,david.rivera@gmail.com,6785554239,1474 Market St,Tucker,GA,30084-1922,2026-04-18
+C1195,laxmi,morris,laxmi.morris@gmail.com,+1 678 555 5743,6543 Smoke Rise Trl,Clarkston,GA,30021,22-Mar-2026
+C1681,khadija,dang,khadija.dang@hotmail.com,470 555 1011,3912 Church St,TUCKER,GA,30084-1206,23-Nov-2026
+C1627,Anjali,Davis,anjali.davis@gmail.com,470.555.2382,3398 Montreal Rd,Clarkston,Ga,30021-4838,"Oct 25, 2026"
+C1393,Bishnu,Martinez,BISHNU.MARTINEZ@GMAIL.COM,470.555.2844,4724 Idlewood Rd,Tucker,GA,30084,7/2/2026
+C1476,Christopher,Brown, christopher.brown@att.net,+1 404 555 5069,2844 Valley Brook Rd, tucker  ,GA,30084,2026-08-10
+C1155,abdi,moreno,abdi.moreno@gmail.com,678-555-7921,4389 Lawrenceville Hwy,Stone Mountain,GA,30083,"Mar 6, 2026"
+C1041,Duc,Louis,duc.louis@yahoo.com,+1 470 555 5702,1830 Montreal Rd,SCOTTDALE,Ga,30079,2026-01-15
+,Efua,Van Dyke,,(770) 555-5689,3716 Idlewood Rd,Clarkston,GA,30021,"Apr 27, 2026"
+C1109,hser,le,hser.le@yahoo.com,4705551059,4242 Memorial Dr,Tucker,ga,30084,2026-02-14
+C1009,diego,mbeki,diego.mbeki@gmail.com,1-770-555-7612,1971 Idlewood Rd,Stone Mountain,GA,30083,4-Jan-2026
+,Selam,Okafor,SELAM.OKAFOR@COMCAST.NET,404.555.8921,1004 Glendale Rd,Decatur,GA,30030-4674,"Aug 23, 2026"
+C1036,Adam,Tesfaye, adam.tesfaye@yahoo.com,(678) 555-6356,695 Valley Brook Rd,Decatur,GA,30032,2026-01-14
+C1304,Amanda,Jackson,amanda.jackson@outlook.com,404.555.4880,1495 Brockett Rd,Decatur,GA,30032,17-May-2026
+C1003,lucia,deluca, lucia.deluca@yahoo.com,(770)555-4929,2352 Memorial Dr,Tucker,GA,30084,1/2/2026
+C1570,PAW,HOSSEINI, paw.hosseini@gmail.com,(470) 555-4814,1636 Northern Ave,Stone Mountain,GA,30083,2026-10-05
+C1098,HSER,HILL,hser.hill@gmail.com,7705556506,1344 Lawrenceville Hwy,Clarkston,GA,30021,2026-02-09
+,LaToya,Moreno,,+1 770 555 3010,2491 Market St,Stone Mountain,GA,30083-5359,11/19/26
+C1405,CHINEDU,MORALES,chinedu.morales@gmail.com,470-555-1806,4521 N Indian Creek Dr,Decatur,GA,30030,"Jul 6, 2026"
+C1455,Kwame,Pradhan, kwame.pradhan@outlook.com,1-770-555-2980,1328 Lawrenceville Hwy,Clarkston,GA,30021,2026-07-27
+,Sofia,Sanchez,sofia.sanchez@gmail.com,(678) 555-1253,177 Idlewood Rd,DECATUR,GA,30030,4/18/2026
+C1204,Ana,McDonald,ana.mcdonald@yahoo.com,(470) 555-3493,5580 Memorial Dr,AVONDALE ESTATES,GA,30002-6753,2026-03-26
+C1144,Juan,MacArthur,juan.macarthur@comcast.net,(470)555-9503,5193 Indian Creek Dr,Stone Mountain,GA,30083-5041,2026-03-01
+C1005,Jennifer,Sharma,jennifer.sharma@outlook.com,+1 770 555 3116,737 Church St,Clarkston,Ga.,30021,2-Jan-2026
+C1244,amina,dinapoli, amina.dinapoli@icloud.com,1-404-555-1639,2481 Brockett Rd,Stone Mountain,Georgia,30083-6015,2026-04-15
+C1194,Layla,Mitchell,layla.mitchell@gmail.com,404 555 7900,999 Hambrick Rd,Avondale Estates,ga,30002-3688,2026-03-22
+C1436,Carlos,Smith,CARLOS.SMITH@ICLOUD.COM,404 555 5940,825 Lawrenceville Hwy,Clarkston,GA ,30021,"Jul 20, 2026"
+C1595,rosa,liu,rosa.liu@outlook.com,1-470-555-3904,3129 Lakeside Dr,TUCKER,GA,30084,2026-10-13
+C1554,Imani,Paw,imani.paw@yahoo.com,678.555.1209,2619 Valley Brook Rd,Scottdale,GA,30079,2026-09-25
+,CHINEDU,LEBLANC,chinedu.leblanc@yahoo.com,,2962 Valley Brook Rd,Clarkston,GA,30021,2026-05-03
+C1563,aaron,hosseini,aaron.hosseini@hotmail.com,(470) 555-5858,6768 Lawrenceville Hwy,Decatur,Ga.,30030,10/1/2026
+C1544,LUIS,O'BRIEN,luis.obrien@comcast.net  ,(404)555-0174,4479 Rockbridge Rd,Tucker,GA,30084-3459,2026-09-20
+C1120,Abdi,De la Cruz,Abdi.delacruz@yahoo.com ,(404)555-6268,4725 Memorial Dr,Stone Mountain,Ga.,30083,2026-02-16
+C1228,MARY,ABEBE,mary.abebe@yahoo.com,404 555 4745,6153 E Ponce de Leon Ave,Tucker,GA ,30084,2026-04-06
+C1255,Hussein,Tesfaye,Hussein.tesfaye@yahoo.com ,770.555.1763,3498 Rowland St,Clarkston,GA,30021,19-Apr-2026
+,William,Le,william.le@outlook.com,470 555 7875,6229 Jolly Ave,Clarkston,GA,30021,2026-04-04
+C1008,Farida,Gurung,farida.gurung@yahoo.com,7705555152,1051 Memorial Dr,Decatur,ga,30030,2026-01-04
+C1510,Paw,Gonzalez,paw.gonzalez@gmail.com,770 555 7295,931 Jolly Ave,Stone Mountain ,GA,30083,09/01/26
+C1426,naw,whitfield,NAW.WHITFIELD@HOTMAIL.COM,470.555.6211,3801 Hambrick Rd,Clarkston,GA,30021-4900,7/15/2026
+,Hussein,Okafor,hussein.okafor@att.net,(678) 555-4464,6822 Memorial Dr,Clarkston,GA ,30021,"Apr 3, 2026"
+C1607,Priya,Hassan,Priya.hassan@gmail.com ,1-404-555-7584,6063 Idlewood Rd,Clarkston,GA,30021,2026-10-17
+C1261,Adaeze,Martin,adaeze.martin@att.net,678 555 6538,539 Memorial Dr,Decatur,GA ,30030,"Apr 22, 2026"
+C1464,Hoa,Asante,Hoa.asante@gmail.com ,1-404-555-3414,595 N Indian Creek Dr,Clarkston,Ga,30021,2026-08-04
+C1105,yan,yamamoto,yan.yamamoto@gmail.com,(470)555-7770,3035 Lawrenceville Hwy,Decatur,ga,30032,12-Feb-2026
+C1552,Jessica,Williams, jessica.williams@outlook.com,404 555 6240,2651 Hambrick Rd, tucker  ,GA ,30084,24-Sep-2026
+C1577,Linda,Ramirez, linda.ramirez@yahoo.com,(470) 555-9111,3758 E Ponce de Leon Ave,Decatur,GA,30030,"Oct 7, 2026"
+C1039,Jean,Paw,jean.paw@yahoo.com,1-470-555-3974,3609 N Indian Creek Dr,Avondale Estates,GA,30002,2026-01-14
+C1458,Sarah,Garcia-Lopez, sarah.garcialopez@yahoo.com,770 555 6426,614 Montreal Rd,Stone Mountain ,Ga.,30083,07/27/26
+C1427,KAYLA,RIVERA,kayla.rivera@outlook.com,404.555.8181,2184 Jolly Ave,Avondale Estates,GA,30002,"Jul 15, 2026"
+C1548,Mariam,Mensah,mariam.mensah@yahoo.com,678.555.5020,4320 Valley Brook Rd,Decatur,GA,30032,"Sep 23, 2026"
+C1026,megan,mbeki,megan.mbeki@comcast.net,(678) 555-0834,6964 E Ponce de Leon Ave,Decatur,Ga,30030,1/9/2026
+C1428,Tyler,Nguyen,tyler.nguyen@gmail.com,6785558908,2420 Lawrenceville Hwy,Lilburn,GA,30047,2026-07-16
+C1699,Nicole,Stewart,nicole.stewart@hotmail.com,770-555-8522,5079 Glendale Rd,Tucker,GA,30084-2480,11/28/2026
+C1578,Arjun,Tanaka,arjun.tanaka@outlook.com,470.555.9811,3962 E Ponce de Leon Ave,Decatur,Georgia,30032,"Oct 7, 2026"
+C1280,David,Allen,david.allen@yahoo.com  ,(678) 555-8825,3124 Idlewood Rd,Tucker,ga,30084,2026-05-03
+C1663,Abdi,Walker,abdi.walker@att.net,(404) 555-7775,1200 Lakeside Dr,Stone Mountain,GA,30083-7452,2026-11-16
+C1460,Amina,O'Neal,AMINA.ONEAL@OUTLOOK.COM,(404) 555-8315,1063 E Ponce de Leon Ave,Decatur,Georgia,30032,27-Jul-2026
+C1613,Tran,Moreno,tran.moreno@icloud.com,(470) 555-3050,3448 Hambrick Rd,Decatur,GA,30032,"Oct 19, 2026"
+C1451,seo-yeon,hoang,seoyeon.hoang@att.net,(770) 555-6589,3922 Rowland St,Decatur,GA,30032,"Jul 26, 2026"
+,Jennifer,Tran, jennifer.tran@yahoo.com,678.555.0680,3382 Montreal Rd,Clarkston,GA,30021,05/07/26
+C1101,Fatima,Pradhan,fatima.pradhan@yahoo.com,470 555 2865,3581 Rockbridge Rd,Tucker,GA,30084,2026-02-10
+C1461,MERON,BROOKS, meron.brooks@outlook.com,770.555.3918,6512 Lawrenceville Hwy,Lilburn,Georgia,30047,"Jul 28, 2026"
+C1157,Ali,Nguyen,ali.nguyen@gmail.com,(404)555-9612,2562 Montreal Rd,Clarkston,Ga,30021-9845,2026-03-07
+C1454,BRITTANY,SAY,brittany.say@gmail.com,(470)555-1469,899 Northern Ave, tucker  ,Ga,30084,07/26/26
+C1169,Keisha,Rivera,keisha.rivera@hotmail.com,+1 404 555 2256,949 Smoke Rise Trl,Clarkston,ga,30021-1973,2026-03-12
+C1682,MIN-JUN,VU,minjun.vu@gmail.com,(770) 555-7094,345 Rowland St,Avondale Estates,Georgia,30002,2026-11-24
+C1608,Eh,Brown,eh.brown@gmail.com,(770)555-8900,4642 Market St,Clarkston,Ga.,30021,"Oct 17, 2026"
+C1413,MARCUS,MCKENZIE,MARCUS.MCKENZIE@GMAIL.COM,1-678-555-3167,4709 Hambrick Rd,Decatur,GA,30030,2026-07-10
+C1391,chinedu,de la cruz,chinedu.delacruz@yahoo.com,(770) 555-1694,3302 Market St,Decatur,GA,30032-9894,2026-07-01
+C1162,Min-jun,Bui,minjun.bui@att.net,4705553020,4755 Northern Ave,Clarkston,GA,30021,2026-03-10
+C1638,Sun,Hosseini,sun.hosseini@comcast.net,(770) 555-3975,366 Memorial Dr,Clarkston,GA,30021,4-Nov-2026
+C1103,MIN-JUN,ABEBE,minjun.abebe@gmail.com,770 555 0372,1277 Rockbridge Rd,Tucker,GA,30084-3803,2026-02-11
+C1565,Danielle,O'Neal,danielle.oneal@outlook.com,(404) 555-0688,4160 Lawrenceville Hwy,Lilburn,GA,30047,2026-10-02
+C1031,nicole,deluca,nicole.deluca@outlook.com,7705556195,949 Montreal Rd,Tucker,Ga,30084,12-Jan-2026
+C1069,Hannah,Htoo, hannah.htoo@att.net,(470) 555-8517,5297 N Indian Creek Dr,Stone Mountain,Ga,30083,1/28/2026
+C1515,Mei,Kang,Mei.kang@yahoo.com ,470.555.8557,1956 Valley Brook Rd,Avondale Estates ,GA ,30002,2026-09-05
+C1388,Maria,Bui,maria.bui@yahoo.com,(470) 555-3201,6367 Jolly Ave,Clarkston,GA,30021,"Jun 28, 2026"
+C1042,Nhung,Wang,nhung.wang@gmail.com,1-470-555-9384,2143 Jolly Ave,Tucker,GA,30084,1/16/2026
+C1126,Selam,Lopez,Selam.lopez@gmail.com ,+1 770 555 1692,473 Lakeside Dr,Tucker,GA,30084,2026-02-18
+C1313,Jean,Johnson,jean.johnson@gmail.com,770-555-2966,1694 E Ponce de Leon Ave,Clarkston,GA,30021,2026-05-21
+C1046,Farida,Iyer,farida.iyer@outlook.com,470-555-8227,1137 N Indian Creek Dr, tucker  ,GA,30084,18-Jan-2026
+C1590,Khadija,Jean-Baptiste, khadija.jeanbaptiste@hotmail.com,(404) 555-2682,4960 Market St,Clarkston,GA,30021,"Oct 12, 2026"
+C1399,hiroshi,hosseini,hiroshi.hosseini@gmail.com,1-470-555-3452,6534 Hambrick Rd,Stone Mountain,ga,30083,2026-07-04
+C1277,ASHLEY,YUSUF,ashley.yusuf@gmail.com,(678) 555-5517,6760 Lakeside Dr,Clarkston ,GA,30021,2026-05-02
+C1441,PATRICIA,GIRMA,patricia.girma@yahoo.com,770-555-3380,5947 Mountain Industrial Blvd,Stone Mountain,ga,30083,"Jul 22, 2026"
+C1672,Ebony,Gonzalez,ebony.gonzalez@gmail.com,+1 770 555 3705,1218 Glendale Rd,Decatur,GA,30030,2026-11-20
+C1429,Meron,Moreno,meron.moreno@yahoo.com,470 555 8925,227 Church St,Clarkston,Ga,30021,16-Jul-2026
+C1007,Mateo,Hosseini,mateo.hosseini@hotmail.com,4705552423,4406 Montreal Rd,Avondale Estates,ga,30002,1/3/2026
+C1417,Rosa,Young,rosa.young@yahoo.com,+1 678 555 2591,210 Northern Ave,Decatur,GA,30032,07/11/26
+C1306,OMAR,SULLIVAN,omar.sullivan@gmail.com,678.555.5203,158 Market St,Decatur,GA,30032,5/18/2026
+C1018,Shanice,Cruz,shanice.cruz@yahoo.com,1-470-555-1188,1679 Rockbridge Rd,Clarkston,GA,30021,01/07/26
+C1340,David,Warsame,David.warsame@outlook.com ,(470)555-6242,4229 Montreal Rd,Decatur,GA,30030,"Jun 8, 2026"
+C1353,EMEKA,KIM,emeka.kim@yahoo.com,1-678-555-3901,5447 Lakeside Dr,Tucker,Ga,30084,6/15/2026
+C1193,abdi,nwosu,abdi.nwosu@gmail.com  ,(678) 555-6251,1802 Rockbridge Rd,Scottdale,GA,30079,03/21/26
+,Amina,O'Neal,amina.oneal@outlook.com,(404)555-8315,1063 E Ponce de Leon Ave,Decatur,ga,30032,2026-07-27
+C1559,Mary,Nguyen,mary.nguyen@yahoo.com,(770) 555-1922,1405 Jolly Ave,Clarkston,GA,30021,09/27/26
+C1142,Samuel,Tesfaye,samuel.tesfaye@att.net,1-770-555-2318,813 Jolly Ave,Stone Mountain,GA,30083,2026-03-01
+C1249,ABDI,HASSAN,abdi.hassan@hotmail.com,678 555 2379,3356 Indian Creek Dr,Clarkston,Georgia,30021,2026-04-17
+C1006,Maria,Osman,maria.osman@outlook.com,(470) 555-7580,6778 Idlewood Rd,Clarkston,GA,30021,01/02/26
+C1237,ram,okonkwo,ram.okonkwo@outlook.com,1-770-555-7054,1031 Glendale Rd,Clarkston,GA,30021,2026-04-11
+,,,,,,,,,
+C1100,KHADIJA,LOUIS,khadija.louis@outlook.com,770 555 6764,6078 Lakeside Dr,Tucker,ga,30084,2/10/2026
+C1697,Joseph,Rahimi,joseph.rahimi@yahoo.com,678.555.9920,2947 Hambrick Rd,Clarkston,Ga,30021,28-Nov-2026
+,megan,mbeki,megan.mbeki@comcast.net,,6964 E Ponce de Leon Ave,Decatur,GA ,30030,1/9/2026
+C1065,Yan,Baker,yan.baker@comcast.net,470-555-6087,3583 Idlewood Rd,Stone Mountain,GA,30083,"Jan 26, 2026"
+,AMINA,DINAPOLI,amina.dinapoli@icloud.com,,2481 Brockett Rd,Stone Mountain,GA,30083,04/15/26
+C1216,Rosa,Moore,rosa.moore@hotmail.com,6785551944,4565 Market St,Decatur,GA,30032,2026-04-01
+C1589,Olivia,Osman,olivia.osman@gmail.com,1-470-555-6192,579 Church St, clarkston  ,GA,30021,"Oct 11, 2026"
+C1092,RACHEL,EDWARDS,rachel.edwards@outlook.com,1-470-555-4672,6447 Lakeside Dr,Stone Mountain,GA,30083,2026-02-06
+C1337,Aaliyah,Hill,aaliyah.hill@yahoo.com,4045557401,6969 Market St,Stone Mountain,GA,30083,2026-06-06
+C1086,Rachel,McDonald,rachel.mcdonald@yahoo.com,404.555.4615,6986 Lawrenceville Hwy,Clarkston,GA,30021,2026-02-05
+C1198,Mateo,Dang,mateo.dang@icloud.com,404.555.6495,2256 N Indian Creek Dr,Tucker,GA,30084,"Mar 23, 2026"
+C1051,Ram,Lopez,ram.lopez@yahoo.com,+1 404 555 9532,4729 Market St,Clarkston,ga,30021,2026-01-21
+C1112,Hoa,Yamamoto,Hoa.yamamoto@yahoo.com ,(470) 555-3614,6632 Lawrenceville Hwy,Tucker,GA,30084,2026-02-15
+C1181,Halima,Bennett, halima.bennett@gmail.com,770 555 2363,5852 Brockett Rd,Avondale Estates,GA ,30002,18-Mar-2026
+C1369,andre,martin,,1-770-555-3958,4350 Lakeside Dr,Decatur,GA ,30030,06/20/26
+C1645,Matthew,Rivera,MATTHEW.RIVERA@HOTMAIL.COM,+1 770 555 4546,2272 Hambrick Rd,Clarkston,ga,30021,11/9/2026
+C1073,Ana,Williams,ana.williams@gmail.com  ,(770)555-5767,474 Montreal Rd,Avondale Estates,GA,30002,02/01/26
+C1264,amina,gurung,amina.gurung@gmail.com  ,404-555-0426,5597 Brockett Rd,Avondale Estates,GA,30002,"Apr 22, 2026"
+C1576,Linda,Rahimi,linda.rahimi@icloud.com,+1 404 555 7146,2287 Rowland St,Stone Mountain,ga,30083,2026-10-07
+C1439,Nhung,Petrov,nhung.petrov@outlook.com,1-770-555-5202,1189 Brockett Rd,Lilburn,GA,30047,7/21/2026
+C1693,KHADIJA,FLORES,khadija.flores@gmail.com,(770) 555-9922,4269 Memorial Dr,Tucker,GA ,30084,2026-11-25
+C1116,Mohamed,Sanchez,mohamed.sanchez@outlook.com,+1 404 555 9431,4104 Glendale Rd,Decatur,GA,30032,"Feb 16, 2026"
+C1345,Kevin,Htoo,kevin.htoo@yahoo.com,770.555.1535,4154 Idlewood Rd,Clarkston,GA,30021,2026-06-10
+C1197,Andrea,Okonkwo,Andrea.okonkwo@comcast.net ,(470) 555-4988,2659 Market St,Tucker,Ga.,30084,2026-03-23
+C1059,Jennifer,Smith-Jones,jennifer.smithjones@yahoo.com,7705554684,2119 Lakeside Dr,Tucker,GA,30084,2026-01-24
+C1295,HIROSHI,TAMANG,hiroshi.tamang@hotmail.com,4045551219,3371 N Indian Creek Dr,Decatur,Ga.,30030,2026-05-13
+C1294,BRANDON,ALLEN,brandon.allen@att.net,4705554554,5683 Idlewood Rd,Stone Mountain,ga,30083,12-May-2026
+C1593,Carlos,Kang,carlos.kang@gmail.com,404.555.5809,6623 E Ponce de Leon Ave,Stone Mountain,Georgia,30083,10/13/2026
+C1272,Zachary,Hoang,zachary.hoang@outlook.com,470 555 9898,1214 Mountain Industrial Blvd,Decatur,GA,30032,2026-04-28
+C1695,Naw,Cruz,naw.cruz@yahoo.com,404-555-1245,6143 Market St,Decatur,GA,30032,"Nov 26, 2026"
+C1516,kayla,harris,kayla.harris@icloud.com,(678) 555-9979,5090 Idlewood Rd,Avondale Estates,GA,30002,6-Sep-2026
+C1283,Jordan,Tran,Jordan.tran@yahoo.com ,470.555.2276,4303 N Indian Creek Dr,Stone Mountain,GA ,30083,2026-05-05
+C1320,arjun,gonzalez,arjun.gonzalez@comcast.net,404.555.7460,3014 Brockett Rd,Stone Mountain,Ga,30083,2026-05-26
+C1603,Valentina,Martin,valentina.martin@yahoo.com,470 555 7569,3655 Idlewood Rd,Tucker,GA,30084-1648,10/16/26
+C1549,Sun,Mbeki,sun.mbeki@outlook.com,770.555.8306,4443 Montreal Rd,Tucker,ga,30084,"Sep 24, 2026"
+C1673,Diego,Joseph,diego.joseph@gmail.com,+1 770 555 4673,6845 Memorial Dr,Clarkston,GA,30021,21-Nov-2026
+C1688,Nhung,Adhikari,,4045553354,5527 Market St,Scottdale,GA,30079,11/24/26
+C1582,amina,de la cruz,amina.delacruz@yahoo.com,1-404-555-7562,5646 Glendale Rd,Clarkston,ga,30021,2026-10-08
+C1533,Yuki,Gurung,yuki.gurung@icloud.com,1-470-555-5289,3840 Jolly Ave, decatur  ,Ga.,30032,14-Sep-2026
+C1025,Yusuf,DeLuca,yusuf.deluca@yahoo.com,(470) 555-1463,4246 Lakeside Dr,AVONDALE ESTATES,Ga,30002,2026-01-09
+C1389,Jean,Htoo,JEAN.HTOO@GMAIL.COM,6785550017,6904 Memorial Dr,Avondale Estates,GA,30002,"Jul 1, 2026"
+C1285,Jennifer,Tran,JENNIFER.TRAN@YAHOO.COM,+1 678 555 0680,3382 Montreal Rd,Clarkston,Georgia,30021,2026-05-07
+C1437,Danielle,Campbell,danielle.campbell@gmail.com,470 555 0818,2557 Northern Ave,Clarkston,ga,30021,07/20/26
+C1070,YUSUF,MORRIS,YUSUF.MORRIS@GMAIL.COM,(770) 555-9482,661 Market St,Stone Mountain,GA,30083,2026-02-01
+C1495,Selam,Okafor,selam.okafor@comcast.net,+1 404 555 8921,1004 Glendale Rd, decatur  ,GA,30030,2026-08-23
+C1422,Andrea,Petrov,,+1 404 555 7768,1733 Northern Ave,Clarkston,GA,30021-1550,2026-07-14
+C1315,Megan,Htoo,megan.htoo@yahoo.com,678 555 5851,5212 E Ponce de Leon Ave,Decatur,GA,30030,2026-05-22
+C1617,Yan,Nguyen,yan.nguyen@comcast.net,1-678-555-8462,2266 Rockbridge Rd,Stone Mountain,GA ,30083-4812,20-Oct-2026
+C1085,Ji-woo,Sullivan,jiwoo.sullivan@outlook.com,(770) 555-5489,6848 N Indian Creek Dr,Scottdale,GA,30079-7241,2/5/2026
+C1398,Fatima,Jones,fatima.jones@gmail.com,(770) 555-0290,6263 E Ponce de Leon Ave,Tucker,GA,30084,4-Jul-2026
+,brittany,alvarez,brittany.alvarez@outlook.com,+1 770 555 4025,263 Northern Ave,Lilburn,GA,30047,2026-05-19
+C1625,Adaeze,Evans, adaeze.evans@gmail.com,1-470-555-1457,4394 Lawrenceville Hwy,Clarkston,Ga.,30021,10/23/26
+C1585,peter,clark,peter.clark@yahoo.com,770.555.2248,617 Hambrick Rd,Clarkston,Ga.,30021,10/9/2026
+C1333,Kayla,Tamang,kayla.tamang@gmail.com,(770) 555-6081,2194 Idlewood Rd,Stone Mountain,GA ,30083,2026-06-03
+C1276,Nadia,Walker,nadia.walker@gmail.com,(470) 555-1408,5773 Mountain Industrial Blvd,Decatur,GA,30030,"May 2, 2026"
+C1415,claudette,martin,claudette.martin@att.net,+1 470 555 6742,4081 Market St,Scottdale,GA,30079,07/11/26
+C1419,Hser,Ibrahim,hser.ibrahim@gmail.com,(470) 555-6088,721 Rockbridge Rd,Decatur,GA,30030-3697,2026-07-13
+C1166,Brittany,McDonald,brittany.mcdonald@gmail.com  ,1-404-555-5912,5621 Rockbridge Rd,Clarkston,GA,30021,2026-03-11
+C1619,david,mitchell,david.mitchell@outlook.com,404 555 5406,5112 Jolly Ave,Stone Mountain ,GA,30083,10/22/2026
+C1196,efua,farah,efua.farah@hotmail.com,770 555 3642,1993 Market St,Stone Mountain ,Georgia,30083,"Mar 22, 2026"
+C1134,Minh,Osman,Minh.osman@outlook.com ,(404)555-7352,1102 Hambrick Rd,Clarkston,GA,30021,2026-02-25
+C1404,Khadija,Reyes,khadija.reyes@yahoo.com,6785551410,5108 Brockett Rd,Decatur,GA,30030,2026-07-06
+C1356,mateo,lopez,mateo.lopez@gmail.com,470-555-0968,5191 Market St,Clarkston,GA,30021,2026-06-16
+C1063,Hiroshi,Asante,hiroshi.asante@hotmail.com  ,4045559729,3018 Indian Creek Dr,Lilburn,Georgia,30047-6206,2026-01-25
+C1223,priya,iyer,priya.iyer@att.net  ,(770) 555-8890,2652 Rockbridge Rd,Tucker,Ga.,30084,2026-04-05
+C1609,Linh,Lee,LINH.LEE@ICLOUD.COM,(404) 555-1571,5086 Hambrick Rd,Decatur,GA,30030,2026-10-18
+C1227,NAW,TORRES,naw.torres@att.net,6785550451,3427 Valley Brook Rd,Decatur,GA,30030,04/06/26
+C1224,JUN,JOSEPH,jun.joseph@gmail.com,(470) 555-7784,5733 Smoke Rise Trl,Stone Mountain,Georgia,30083,4/5/2026
+C1217,Shanice,Asante,shanice.asante@att.net,(770) 555-1604,2234 Jolly Ave,Stone Mountain,GA ,30083,04/01/26
+C1528,Priya,Haile, priya.haile@outlook.com,1-470-555-3382,6051 Brockett Rd,Clarkston,GA ,30021,9/10/2026
+C1352,Ebony,Morris,Ebony.morris@outlook.com ,(404) 555-8766,5926 Glendale Rd,Clarkston,Ga.,30021,"Jun 14, 2026"
+,NHUNG,PETROV,nhung.petrov@outlook.com,1-770-555-5202,1189 Brockett Rd,Lilburn ,Georgia,30047,2026-07-21
+C1064,Layla,Pradhan,layla.pradhan@gmail.com,1-470-555-1474,5640 Mountain Industrial Blvd,Decatur,GA,30030,26-Jan-2026
+C1302,camila,eze, camila.eze@gmail.com,(470) 555-4112,5308 Church St,Clarkston,GA,30021,2026-05-17
+C1635,john,thompson,JOHN.THOMPSON@ICLOUD.COM,(470) 555-4152,5779 Church St,Stone Mountain,GA,30083,2026-11-03
+C1583,kayla,wilson,kayla.wilson@gmail.com,(770) 555-7961,1969 Rowland St,Tucker,GA,30084,10/08/26
+C1629,Kwame,Carter,kwame.carter@gmail.com,470 555 6570,4200 Church St,Clarkston,Georgia,30021,2026-11-01
+C1130,Paw,Adhikari,,(770) 555-4270,1727 Memorial Dr,Clarkston,ga,30021-3240,2/23/2026
+C1581,Mary,Tran,mary.tran@yahoo.com,678.555.7307,6161 Rockbridge Rd, stone mountain  ,GA,30083,"Oct 8, 2026"
+,Jordan,Tran,Jordan.tran@yahoo.com ,470.555.2276,4303 N Indian Creek Dr,Stone Mountain,ga,30083,2026-05-05
+C1499,DUC,GARCIA-LOPEZ,duc.garcialopez@yahoo.com,(404) 555-2017,1847 Brockett Rd,Tucker,GA,30084,"Aug 25, 2026"
+C1674,JEAN,ROBERTS,jean.roberts@outlook.com,4705559906,5932 Idlewood Rd,Tucker,GA,30084,"Nov 21, 2026"
+C1468,Jamal,Hassan,jamal.hassan@gmail.com,(470) 555-7849,175 E Ponce de Leon Ave,Clarkston,ga,30021,2026-08-05
+,Hannah,Nguyen,hannah.nguyen@att.net  ,,721 N Indian Creek Dr,Tucker,GA,30084,09/09/26
+C1403,VALENTINA,TANAKA,valentina.tanaka@yahoo.com,770-555-7008,5196 Lawrenceville Hwy,Tucker,GA,30084,2026-07-06
+C1147,adam,okonkwo,adam.okonkwo@hotmail.com,470 555 0717,1209 Memorial Dr,Clarkston,GA,30021,03/02/26
+C1179,andre,le,andre.le@gmail.com,1-404-555-5314,5784 Market St,Clarkston,GA,30021,"Mar 17, 2026"
+C1291,Seo-yeon,Whitfield,seoyeon.whitfield@outlook.com,(404)555-7047,1100 Rowland St,Tucker,Ga.,30084,5/10/2026
+C1104,Yuki,Clark, yuki.clark@yahoo.com,678.555.7032,6675 Idlewood Rd,Stone Mountain,GA,30083-2492,2026-02-11
+C1086,Rachel,McDonald,rachel.mcdonald@yahoo.com,404.555.4615,6986 Lawrenceville Hwy,Clarkston,GA,30021,2026-02-05
+C1634,Hiroshi,Miller,HIROSHI.MILLER@YAHOO.COM,770 555 5371,3886 Rowland St,Lilburn,GA,30047,11/03/26
+C1500,Maria,Liu,maria.liu@gmail.com,7705550530,4171 Rowland St,Avondale Estates,GA,30002,08/25/26
+C1184,Mateo,Pierre,mateo.pierre@gmail.com  ,678.555.0486,262 Mountain Industrial Blvd, avondale estates  ,Georgia,30002,03/19/26
+C1459,Esther,Martin,esther.martin@hotmail.com,(470)555-0885,2530 Rockbridge Rd,Tucker,GA,30084,07/27/26
+C1392,Kevin,De la Cruz,kevin.delacruz@gmail.com,404-555-5454,4941 Indian Creek Dr,Clarkston,GA,30021,2026-07-02
+C1339,Wei,Morris,wei.morris@gmail.com,+1 678 555 4168,6898 Glendale Rd,Stone Mountain,GA,30083,2026-06-08
+C1509,Tesfaye,Bekele,tesfaye.bekele@hotmail.com,470.555.8900,6544 Memorial Dr,Stone Mountain,Georgia,30083,2026-09-01
+,Luis,Clark,luis.clark@gmail.com,(678) 555-4498,3815 Glendale Rd,Tucker,GA,30084,2026-11-26
+C1114,Maria,Ahmed,MARIA.AHMED@YAHOO.COM,470.555.8171,4232 Montreal Rd,Clarkston,ga,30021,2026-02-15
+C1284,jamal,jung,jamal.jung@gmail.com,(470) 555-7204,5136 Valley Brook Rd,Stone Mountain,GA,30083,5/7/2026
+C1489,Ali,Jackson,ali.jackson@comcast.net,7705557934,3673 Northern Ave,Stone Mountain ,GA,30083,2026-08-18
+C1252,Miguel,Martinez,miguel.martinez@att.net,1-404-555-5909,2708 Mountain Industrial Blvd,Clarkston,GA ,30021,2026-04-18
+C1657,MIN-JUN,PIERRE,minjun.pierre@gmail.com,+1 770 555 6215,5960 Smoke Rise Trl,Stone Mountain,GA,30083,11/13/2026
+C1033,FARIDA,LEBLANC,farida.leblanc@gmail.com,678-555-5538,1587 Market St,Clarkston,GA,30021-3303,2026-01-13
+C1676,Amina,Chen,amina.chen@hotmail.com,470-555-5502,4308 Church St,Avondale Estates,GA,30002,"Nov 21, 2026"
+C1694,Luis,Clark,LUIS.CLARK@GMAIL.COM,(678) 555-4498,3815 Glendale Rd,Tucker,Georgia,30084,11/26/2026
+C1210,Ngozi,Evans,ngozi.evans@outlook.com,470 555 4133,5226 Rockbridge Rd,Avondale Estates,Ga,30002-5819,03/28/26
+C1052,Keisha,Osman,,6785558721,336 Smoke Rise Trl,Stone Mountain,Ga,30083,01/22/26
+C1659,esther,mensah,esther.mensah@icloud.com  ,770-555-0504,4494 Lakeside Dr,Clarkston,Ga,30021,11/14/2026
+C1213,Layla,MacArthur,layla.macarthur@att.net,+1 470 555 6987,6950 Jolly Ave,Stone Mountain,GA,30083,04/01/26
+C1406,KHADIJA,ABEBE,khadija.abebe@yahoo.com  ,678 555 0747,4622 Northern Ave,Tucker,GA,30084,7-Jul-2026
+C1466,michael,martinez,michael.martinez@comcast.net,(470)555-0738,411 Smoke Rise Trl,Scottdale,GA,30079,2026-08-04
+C1524,Hari,Greene,hari.greene@outlook.com,+1 770 555 5306,3177 Northern Ave,Lilburn,GA,30047,"Sep 9, 2026"
+,joseph,alvarez,JOSEPH.ALVAREZ@GMAIL.COM,,3789 Lawrenceville Hwy, stone mountain  ,GA,30083,2026-06-22
+C1280,David,Allen,david.allen@yahoo.com  ,(678) 555-8825,3124 Idlewood Rd,Tucker,ga,30084,2026-05-03
+,JAMAL,HASSAN,jamal.hassan@gmail.com  ,1-470-555-7849,175 E Ponce de Leon Ave,Clarkston,Ga,30021,5-Aug-2026
+C1153,LUIS,BROOKS,luis.brooks@outlook.com,+1 678 555 7100,2328 Lawrenceville Hwy,Decatur,GA,30032,5-Mar-2026
+C1678,claudette,deluca,claudette.deluca@outlook.com,(678) 555-9836,2343 Brockett Rd,Avondale Estates,GA,30002,2026-11-22
+C1344,FATIMA,JUNG,fatima.jung@gmail.com,(470) 555-8531,4833 Smoke Rise Trl,Decatur,GA,30030,10-Jun-2026
+C1527,Hannah,Nguyen, hannah.nguyen@att.net,770.555.0363,721 N Indian Creek Dr,Tucker,GA ,30084,9/9/2026
+C1304,Amanda,Jackson,amanda.jackson@outlook.com,404.555.4880,1495 Brockett Rd,Decatur,GA,30032,17-May-2026
+C1655,Tesfaye,Hill,tesfaye.hill@hotmail.com,770.555.0551,2151 Northern Ave,Stone Mountain ,Ga,30083,11/13/26
+C1374,Joseph,Alvarez,joseph.alvarez@gmail.com,(470) 555-7872,3789 Lawrenceville Hwy,Stone Mountain,GA,30083,22-Jun-2026
+,JORDAN,REDDY,,404.555.5244,1580 Brockett Rd,Decatur ,GA,30030,2026-07-07
+C1087,Hannah,Paw,hannah.paw@gmail.com,(404) 555-1241,5769 Rockbridge Rd,Clarkston,Ga,30021,2026-02-05
+C1555,HARI,LE,Hari.le@gmail.com ,(770)555-3949,528 Glendale Rd,Stone Mountain,Ga.,30083,2026-09-25
+,keisha,park,keisha.park@yahoo.com  ,(470) 555-4504,5957 Church St,Decatur,GA,30030,2026-06-28
+C1700,ABDI,CLARK,abdi.clark@yahoo.com  ,678-555-1718,1072 Lakeside Dr,AVONDALE ESTATES,Georgia,30002-2787,2026-11-28
+C1668,HUI,BENNETT,hui.bennett@gmail.com,770-555-0770,5659 Lawrenceville Hwy,Stone Mountain,GA,30083-3759,2026-11-18
+C1546,EMILY,WARSAME, emily.warsame@comcast.net,678.555.9528,6906 Lakeside Dr,Lilburn,GA,30047-5875,"Sep 22, 2026"
+C1633,khadija,morales,khadija.morales@yahoo.com,4705550525,5495 Lakeside Dr,CLARKSTON,GA,30021,11/03/26
+C1079,diego,leblanc,diego.leblanc@yahoo.com,678 555 6142,6247 Rockbridge Rd,Decatur,GA,30030,2026-02-03
+C1532,James,Ahmed,james.ahmed@icloud.com,678 555 2563,1595 Glendale Rd,STONE MOUNTAIN,GA,30083,"Sep 13, 2026"
+C1338,BRITTANY,WRIGHT,brittany.wright@comcast.net,7705559184,4907 Mountain Industrial Blvd,CLARKSTON,Georgia,30021,2026-06-08
+C1123,ali,le,ali.le@yahoo.com,4705557406,5633 Valley Brook Rd,Tucker,GA,30084,"Feb 18, 2026"
+C1107,Mei,Park, mei.park@yahoo.com,678 555 9232,5633 Church St,Clarkston,GA,30021,2026-02-13
+C1382,latoya,hassan,latoya.hassan@gmail.com,+1 770 555 3547,2715 Market St,Clarkston,Georgia,30021,06/27/26
+C1431,DANIEL,HOANG,daniel.hoang@outlook.com  ,4045557155,3578 Rowland St,Stone Mountain,GA,30083,7/16/2026
+C1364,Sarah,Gurung,sarah.gurung@gmail.com,(470) 555-3427,5254 Montreal Rd,Clarkston,GA,30021,2026-06-20
+C1183,beth,desir,beth.desir@att.net,678.555.3971,2429 Market St,Clarkston,Ga,30021,2026-03-19
+C1383,Kwame,Jones,kwame.jones@gmail.com,(404) 555-0599,2152 Rowland St, tucker  ,GA,30084-2961,06/27/26
+C1354,Megan,McKenzie,megan.mckenzie@icloud.com,(678) 555-0207,4232 Rowland St,Clarkston,GA,30021,2026-06-15
+C1379,KWAME,MORRIS,kwame.morris@gmail.com,404.555.5563,3656 E Ponce de Leon Ave,Tucker,Ga,30084,6/25/2026
+C1594,juan,robinson,juan.robinson@outlook.com,6785556452,4332 Glendale Rd,Stone Mountain,GA,30083,"Oct 13, 2026"
+C1349,JI-WOO,DE LA CRUZ,jiwoo.delacruz@yahoo.com,+1 770 555 1655,5131 Church St,Clarkston,GA,30021,2026-06-11
+C1434,hoa,reyes,hoa.reyes@outlook.com,+1 770 555 2585,5933 Rockbridge Rd, decatur  ,GA ,30030,07/19/26
+,Priya,Collins, priya.collins@yahoo.com,7705554130,3783 Idlewood Rd,Clarkston,GA,30021,3/3/2026
+C1146,hui,campbell,hui.campbell@gmail.com  ,(770) 555-0691,5493 E Ponce de Leon Ave,Tucker,GA,30084,1-Mar-2026
+C1660,Abdi,Desir,ABDI.DESIR@YAHOO.COM,+1 678 555 1964,1497 Indian Creek Dr,Tucker,GA,30084,2026-11-15
+C1671,LaToya,Moreno,latoya.moreno@gmail.com,1-770-555-3010,2491 Market St,Stone Mountain,Ga,30083,11/19/26
+C1368,Emeka,Rodriguez, emeka.rodriguez@gmail.com,4045556323,6173 Mountain Industrial Blvd,Decatur,ga,30032,2026-06-20
+C1067,NATHAN,HARRIS,nathan.harris@comcast.net,770-555-0531,2137 Brockett Rd,Decatur ,GA,30030-1801,28-Jan-2026
+C1624,maria,dang,maria.dang@outlook.com,470-555-6637,3015 Indian Creek Dr,Avondale Estates,ga,30002-3654,2026-10-23
+C1214,Chinedu,Okafor,chinedu.okafor@gmail.com,404.555.2510,3700 N Indian Creek Dr, stone mountain  ,GA,30083,2026-04-01
+C1492,RAM,ALLEN,ram.allen@outlook.com,+1 678 555 9328,4768 Lakeside Dr,Avondale Estates,GA,30002,22-Aug-2026
+C1138,Danielle,Nguyen,danielle.nguyen@gmail.com  ,1-770-555-4691,1679 E Ponce de Leon Ave,Decatur,GA,30030,02/27/26
+C1309,jun,pham,Jun.pham@att.net ,770-555-2349,725 Rowland St,Lilburn,GA,30047,2026-05-20
+C1442,Ram,Singh,ram.singh@gmail.com,(404) 555-6217,5660 Lawrenceville Hwy,Avondale Estates,Ga.,30002,07/23/26
+C1219,kevin,singh,kevin.singh@outlook.com,(770) 555-6398,4054 Glendale Rd,Stone Mountain,Ga.,30083,2026-04-02
+C1463,Danielle,Abdullahi,danielle.abdullahi@att.net  ,470 555 5916,2946 Smoke Rise Trl,Clarkston,Ga.,30021,"Aug 2, 2026"
+C1296,Ahmed,Young,ahmed.young@icloud.com,4705558105,711 N Indian Creek Dr,Stone Mountain,GA,30083,13-May-2026
+C1201,Jordan,Robinson,jordan.robinson@yahoo.com,1-678-555-4678,472 Jolly Ave,Clarkston,GA,30021,2026-03-24
+C1651,FARIDA,PETROV,farida.petrov@hotmail.com,+1 470 555 3087,4232 Montreal Rd,Avondale Estates,GA ,30002-7396,2026-11-11
+C1234,Nadia,Harris,nadia.harris@icloud.com,(404) 555-3487,260 Glendale Rd,Tucker,GA,30084-8526,4/10/2026
+C1335,naw,flores,naw.flores@yahoo.com  ,6785550516,374 Church St,Clarkston,GA,30021,2026-06-04
+C1168,Ram,Reyes,Ram.reyes@outlook.com ,(470)555-7244,3882 Market St,Tucker,GA,30084,2026-03-12
+C1365,Bishnu,Hoang,bishnu.hoang@yahoo.com,(470) 555-8131,2664 Brockett Rd,Clarkston,GA,30021,"Jun 20, 2026"
+,nhung,morales,nhung.morales@att.net,,3720 Brockett Rd,Decatur,GA,30032,01/08/26
+,MARIA,OSMAN,maria.osman@outlook.com,(470) 555-7580,6778 Idlewood Rd,Clarkston ,GA,30021,2-Jan-2026
+C1222,William,Le,william.le@outlook.com  ,(470) 555-7875,6229 Jolly Ave,CLARKSTON,Ga,30021,2026-04-04
+C1055,selam,osman,selam.osman@comcast.net,,339 Church St,Stone Mountain,GA,30083,2026-01-22
+C1620,MATEO,MORALES,mateo.morales@yahoo.com,(678) 555-3803,1282 Smoke Rise Trl,DECATUR,GA,30030,2026-10-22
+C1318,adam,scott,adam.scott@outlook.com,(470) 555-5347,257 Glendale Rd,Stone Mountain ,GA,30083,2026-05-25
+C1445,ram,gupta,RAM.GUPTA@ICLOUD.COM,6785554040,5170 Rowland St,Avondale Estates,GA,30002,2026-07-23
+,Imani,Farah,,678 555 9144,3370 Lawrenceville Hwy,Decatur,GA,30032,2026-02-01
+C1423,JUN,LE,jun.le@gmail.com,7705559317,4035 Rockbridge Rd,Scottdale,GA,30079,07/14/26
+C1106,amina,tamang,amina.tamang@gmail.com,6785557877,1980 Valley Brook Rd,Clarkston,GA,30021,2026-02-13
+C1099,Halima,Campbell,halima.campbell@icloud.com,770-555-7841,3186 Brockett Rd,Tucker,ga,30084-6399,02/10/26
+C1175,Emeka,Van Dyke,emeka.vandyke@gmail.com,7705552262,3291 N Indian Creek Dr,Clarkston,GA,30021,2026-03-15
+C1418,Tyler,Scott, tyler.scott@icloud.com,(470) 555-1638,164 N Indian Creek Dr,Clarkston,GA,30021,2026-07-12
+,hannah,nguyen,hannah.nguyen@att.net,(770) 555-0363,721 N Indian Creek Dr,Tucker ,GA,30084,2026-09-09
+C1679,ram,robinson,ram.robinson@outlook.com,6785556228,2379 Brockett Rd,Clarkston,GA,30021,22-Nov-2026
+C1493,RAHIM,IBRAHIM,rahim.ibrahim@outlook.com,404-555-3566,3536 Rockbridge Rd,Avondale Estates,GA,30002-7813,2026-08-23
+C1457,James,Okafor,james.okafor@outlook.com,404 555 4751,3947 Mountain Industrial Blvd, clarkston  ,GA,30021,"Jul 27, 2026"
+C1665,Maria,Brooks,maria.brooks@gmail.com,404 555 8577,3783 Hambrick Rd,Tucker ,GA,30084,"Nov 17, 2026"
+C1057,Mary,Pradhan,mary.pradhan@outlook.com,(678) 555-3272,1675 Brockett Rd,Clarkston ,GA,30021,2026-01-23
+C1053,Andrea,Lewis,andrea.lewis@gmail.com  ,(770) 555-3847,3729 Rockbridge Rd,Clarkston,Georgia,30021,2026-01-22
+C1311,joseph,pierre,joseph.pierre@yahoo.com,+1 678 555 6486,5789 Mountain Industrial Blvd,Clarkston,GA,30021,05/21/26
+C1692,grace,taylor,grace.taylor@gmail.com,(470) 555-3351,2935 Idlewood Rd,Decatur,Ga,30030,11/25/26
+C1443,james,flores,James.flores@icloud.com ,(678) 555-4071,2944 Brockett Rd,Lilburn,Ga.,30047,23-Jul-2026
+C1469,FARIDA,WANG,FARIDA.WANG@GMAIL.COM,678 555 6438,4961 Valley Brook Rd,Stone Mountain,GA ,30083-6526,5-Aug-2026
+C1145,OLIVIA,CHEN,olivia.chen@hotmail.com,4705556893,832 Brockett Rd,Clarkston,GA,30021,03/01/26
+C1359,Hui,Lopez,hui.lopez@att.net,(770) 555-2088,6668 Memorial Dr,Decatur,GA,30030,18-Jun-2026
+C1232,EMILY,MARTIN, emily.martin@outlook.com,(678) 555-2781,6178 Hambrick Rd,Decatur,Georgia,30032-8651,9-Apr-2026
+C1080,brandon,hosseini, brandon.hosseini@gmail.com,1-678-555-2983,4381 Northern Ave,Clarkston ,GA,30021,"Feb 3, 2026"
+C1289,Tesfaye,Liu,tesfaye.liu@gmail.com,(404)555-8417,5314 E Ponce de Leon Ave,Tucker,GA,30084,2026-05-09
+C1630,Hussein,Smith-Jones,hussein.smithjones@outlook.com,770 555 1759,4114 Lakeside Dr,Tucker,GA,30084,2026-11-01
+C1132,MEGAN,BAKER,megan.baker@gmail.com,(404)555-2141,3526 Lawrenceville Hwy,TUCKER,ga,30084,2026-02-23
+,dawit,cruz,dawit.cruz@yahoo.com,470 555 0334,3056 Market St,Lilburn,GA,30047,08/09/26
+,,,,,,,,,
+C1456,Miguel,Louis,miguel.louis@icloud.com,1-770-555-5648,138 Market St,Clarkston,GA,30021,07/27/26
+C1259,Olivia,Liu,olivia.liu@yahoo.com,4045554397,574 Market St,Stone Mountain,GA,30083-4445,"Apr 21, 2026"
+C1257,chinedu,baker,chinedu.baker@outlook.com,(404) 555-2903,1405 Montreal Rd,Decatur,Ga.,30030,4/20/2026
+C1525,KOFI,MACARTHUR,kofi.macarthur@outlook.com,4705557497,3512 Valley Brook Rd,Stone Mountain ,GA,30083,2026-09-09
+C1362,Dawit,King,dawit.king@yahoo.com,(470) 555-7995,5745 Market St,Lilburn,GA,30047,2026-06-18
+C1049,Ram,Jean-Baptiste,ram.jeanbaptiste@outlook.com,470 555 8697,6586 Northern Ave,Stone Mountain,GA,30083,2026-01-20
+C1148,Fatima,Nelson,FATIMA.NELSON@YAHOO.COM,(404) 555-7526,5353 Lawrenceville Hwy,Stone Mountain,GA,30083,2026-03-03
+C1128,Layla,Hoang,layla.hoang@outlook.com,(404) 555-9572,3006 Lawrenceville Hwy, stone mountain  ,GA,30083,2026-02-20
+,,,,,,,,,
+C1534,LAUREN,LINDQVIST,lauren.lindqvist@comcast.net,+1 470 555 8148,2775 Mountain Industrial Blvd,Stone Mountain,GA,30083,"Sep 15, 2026"
+,Amina,O'Neal,,(404)555-8315,1063 E Ponce de Leon Ave,Decatur,GA,30032,2026-07-27
+C1208,zainab,mensah,zainab.mensah@gmail.com,(770)555-1721,3951 Rockbridge Rd,Tucker,Georgia,30084,"Mar 27, 2026"
+C1267,Terrence,Cruz,TERRENCE.CRUZ@YAHOO.COM,(404) 555-9488,3359 Montreal Rd,Clarkston ,GA ,30021-3967,2026-04-23
+,NGOZI,LEWIS,ngozi.lewis@comcast.net,(404)555-6890,6934 Jolly Ave,Tucker,GA,30084,16-Oct-2026
+,WEI,SINGH,Wei.singh@gmail.com ,1-678-555-9155,6390 Jolly Ave,Clarkston,GA,30021,2026-05-07
+C1465,nadia,martinez,nadia.martinez@att.net,1-770-555-2143,4967 Glendale Rd,Decatur,GA,30030-4140,8/4/2026
+C1074,Imani,Farah,imani.farah@yahoo.com,678-555-9144,3370 Lawrenceville Hwy, decatur  ,GA ,30032,02/01/26
+C1268,Adam,Roberts,adam.roberts@gmail.com  ,(404) 555-0928,6502 Northern Ave,LILBURN,GA ,30047,23-Apr-2026
+C1312,nathan,mckenzie,NATHAN.MCKENZIE@ATT.NET,470-555-8436,5429 Smoke Rise Trl,Avondale Estates,GA,30002,5/21/2026
+,BRANDON,LE,brandon.le@yahoo.com  ,1-470-555-2057,4572 Smoke Rise Trl,Decatur,ga,30030,1/22/2026
+C1262,Ebony,Miller, ebony.miller@gmail.com,6785555212,4809 N Indian Creek Dr,Clarkston,GA,30021,2026-04-22
+C1632,EBONY,SAY, ebony.say@outlook.com,4045550529,1595 Memorial Dr,Decatur,GA,30032,2026-11-03
+C1307,ravi,harris,ravi.harris@outlook.com,(470)555-2538,301 Memorial Dr,Tucker,GA,30084,"May 19, 2026"
+C1446,Sun,Bennett,sun.bennett@gmail.com  ,1-770-555-3126,6478 Valley Brook Rd,Clarkston,GA,30021,"Jul 24, 2026"
+C1517,Kwame,Iyer,kwame.iyer@gmail.com,404-555-3484,1888 Smoke Rise Trl,Stone Mountain,GA,30083-3604,2026-09-06
+C1666,Patricia,Tran, patricia.tran@hotmail.com,+1 470 555 2880,851 Idlewood Rd,Tucker,Ga.,30084,2026-11-17
+C1308,brittany,alvarez, brittany.alvarez@outlook.com,(770) 555-4025,263 Northern Ave,Lilburn,GA,30047,"May 19, 2026"
+C1448,Ravi,Van Dyke,ravi.vandyke@gmail.com,(678) 555-1867,4468 Lawrenceville Hwy,Clarkston,GA,30021,"Jul 25, 2026"
+C1206,linh,martinez,linh.martinez@outlook.com,(470) 555-5354,1389 Glendale Rd,Tucker,GA,30084,"Mar 26, 2026"
+C1644,Nathan,Vu,nathan.vu@gmail.com,1-404-555-1230,186 N Indian Creek Dr,Clarkston,GA,30021-8092,8-Nov-2026
+C1037,Ama,Owusu,ama.owusu@yahoo.com,470-555-2555,269 Northern Ave,Clarkston,GA,30021,1/14/2026
+C1020,nhung,morales,nhung.morales@att.net  ,(470)555-6412,3720 Brockett Rd,Decatur,GA,30032-7945,8-Jan-2026
+C1654,Sun,Hill,sun.hill@gmail.com,470-555-0628,5292 N Indian Creek Dr,Clarkston,GA,30021-4843,11/12/26
+,,,,,,,,,
+C1602,Ngozi,Lewis,ngozi.lewis@comcast.net,4045556890,6934 Jolly Ave,Tucker,Ga.,30084,16-Oct-2026
+C1088,David,Mensah,david.mensah@gmail.com,678-555-6641,4949 Glendale Rd,Avondale Estates,GA ,30002-1859,2026-02-05
+C1135,Aaliyah,King,Aaliyah.king@yahoo.com ,1-678-555-8075,5849 Church St, clarkston  ,GA,30021,2026-02-25
+C1623,EH,PARK,EH.PARK@GMAIL.COM,+1 404 555 7376,1934 Rockbridge Rd,Decatur,GA,30030,23-Oct-2026
+C1316,eh,flores,eh.flores@hotmail.com  ,1-678-555-0325,5551 Brockett Rd, decatur  ,GA,30032,2026-05-23
+C1044,Beth,Osman,beth.osman@outlook.com,1-470-555-7460,4938 E Ponce de Leon Ave,Clarkston,GA,30021,2026-01-17
+,Yuki,Clark,yuki.clark@yahoo.com,678-555-7032,6675 Idlewood Rd,Stone Mountain,GA,30083,"Feb 11, 2026"
+C1569,Seo-yeon,Joseph,seoyeon.joseph@comcast.net,470 555 5740,437 Lakeside Dr,Scottdale,GA ,30079,10/4/2026
+C1060,KEISHA,EDWARDS,KEISHA.EDWARDS@GMAIL.COM,678.555.4529,2551 Church St,STONE MOUNTAIN,GA,30083,25-Jan-2026
+C1556,SOFIA,MORALES,sofia.morales@yahoo.com,(404) 555-6601,3710 Brockett Rd,Avondale Estates,GA,30002,"Sep 25, 2026"
+C1478,Tyler,Martinez,tyler.martinez@att.net,678 555 5601,1239 N Indian Creek Dr,Scottdale,GA ,30079,2026-08-10
+C1626,Chinedu,Brown,chinedu.brown@gmail.com,770-555-8875,2076 Jolly Ave,Clarkston,Ga.,30021,25-Oct-2026
+C1167,pierre,campbell,pierre.campbell@outlook.com,404-555-8087,3981 Rockbridge Rd,Clarkston,Ga,30021,12-Mar-2026
+C1543,tesfaye,edwards,tesfaye.edwards@yahoo.com,+1 678 555 7751,3027 Rowland St,Decatur,Georgia,30030,9/20/2026
+,DANIELLE,CAMPBELL,danielle.campbell@gmail.com,(470)555-0818,2557 Northern Ave,Clarkston,GA,30021,07/20/26
+C1330,PRIYA,HILL,priya.hill@hotmail.com,(470) 555-6079,2281 Brockett Rd,Clarkston,GA,30021-3280,"Jun 2, 2026"
+C1435,Stephanie,Chen,stephanie.chen@gmail.com,(404)555-1627,5300 Rockbridge Rd, clarkston  ,GA,30021,7/19/2026
+C1011,Laxmi,Garcia-Lopez,laxmi.garcialopez@gmail.com  ,1-470-555-1571,710 Church St,Clarkston,GA,30021,2026-01-04
+C1254,Ji-woo,Alvarez,jiwoo.alvarez@gmail.com,(404) 555-2150,4729 Church St,Decatur,GA,30032,"Apr 18, 2026"
+C1102,ANTHONY,GURUNG,anthony.gurung@gmail.com,(404) 555-7400,208 Market St,Clarkston,GA,30021,2026-02-11
+C1348,STEPHANIE,DAVIS,stephanie.davis@yahoo.com,(678) 555-3113,4429 E Ponce de Leon Ave,Clarkston,GA,30021,11-Jun-2026
+C1444,LUCIA,MORENO,lucia.moreno@gmail.com,(770) 555-6170,6051 Valley Brook Rd,Clarkston,Ga.,30021,2026-07-23
+C1467,Hoa,Chen,Hoa.chen@gmail.com ,(770)555-7510,5277 Mountain Industrial Blvd,Clarkston,Ga.,30021,2026-08-04
+C1131,Christopher,Nguyen,christopher.nguyen@outlook.com  ,470-555-0526,2974 Mountain Industrial Blvd,Tucker ,GA,30084,2026-02-23
+C1150,John,Davis,john.davis@yahoo.com,1-770-555-1610,4021 Rockbridge Rd,Avondale Estates,Ga,30002,2026-03-03
+C1129,hui,reyes,hui.reyes@yahoo.com,770-555-7121,3018 Church St,Clarkston,ga,30021,2026-02-20
+C1125,JUSTIN,NWOSU,justin.nwosu@yahoo.com,770 555 0375,5817 Valley Brook Rd,Lilburn,GA,30047,2/18/2026
+C1452,bishnu,hill,bishnu.hill@gmail.com,(470) 555-3552,3185 Hambrick Rd,Tucker,ga,30084,26-Jul-2026
+C1136,PETER,REYES,peter.reyes@yahoo.com,(770) 555-6838,6390 Idlewood Rd,Avondale Estates,GA,30002,2/25/2026
+C1115,Rachel,Hill,rachel.hill@att.net,(404) 555-7163,6048 Idlewood Rd,CLARKSTON,Ga,30021,15-Feb-2026
+C1334,Sita,Gonzalez,sita.gonzalez@outlook.com,+1 404 555 8215,3597 Lawrenceville Hwy,Tucker,Ga,30084,"Jun 3, 2026"
+C1187,EH,VU,eh.vu@yahoo.com  ,678.555.2210,4154 Glendale Rd,Clarkston,GA,30021,2026-03-19
+C1182,Patricia,Mitchell,patricia.mitchell@outlook.com,(404) 555-1469,2354 Memorial Dr,Clarkston,Georgia,30021,"Mar 18, 2026"
+C1326,Esther,Liu,esther.liu@outlook.com,470.555.5089,523 N Indian Creek Dr,Stone Mountain,GA,30083,2026-06-01
+C1180,MARCUS,BAPTISTE,marcus.baptiste@outlook.com,(404)555-9755,5504 Rockbridge Rd,Clarkston,ga,30021,2026-03-18
+C1380,MATTHEW,KANG,matthew.kang@gmail.com,678-555-4300,4110 Hambrick Rd,Tucker,GA,30084,26-Jun-2026
+C1358,Rahim,Torres,rahim.torres@gmail.com,470.555.2162,3176 Montreal Rd,Stone Mountain,GA,30083-4804,2026-06-17
+C1560,david,ramirez,DAVID.RAMIREZ@YAHOO.COM,7705551222,691 Northern Ave,Stone Mountain,GA,30083,2026-09-27
+,Luis,Clark,,1-678-555-4498,3815 Glendale Rd,Tucker,GA,30084,11/26/2026
+C1401,Olivia,Asante,olivia.asante@gmail.com,(678) 555-5854,6718 Rowland St,Clarkston ,GA,30021,7/5/2026
+C1186,MATEO,WONG,mateo.wong@yahoo.com,470 555 8524,1739 Idlewood Rd,Lilburn,ga,30047,2026-03-19
+C1156,Joseph,Anderson,joseph.anderson@gmail.com,4705557135,5595 Valley Brook Rd,Clarkston,ga,30021-5254,6-Mar-2026
+C1540,layla,clark,layla.clark@yahoo.com,(404)555-2533,2672 Glendale Rd,Decatur,GA,30030,2026-09-18
+C1553,ANA,WARSAME,ana.warsame@hotmail.com,770.555.1608,1623 Rockbridge Rd,Lilburn,GA ,30047,2026-09-25
+C1592,sita,sanchez,sita.sanchez@icloud.com,(404)555-5822,3966 Rowland St,Clarkston,Ga.,30021,10/12/2026
+C1485,yan,desir,yan.desir@att.net,770-555-7721,2802 Hambrick Rd,Scottdale,Ga,30079,2026-08-16
+C1263,Hamid,Sharma,hamid.sharma@att.net,470-555-7908,2833 Northern Ave,Clarkston,GA,30021,2026-04-22
+C1265,Wei,Ingram,wei.ingram@yahoo.com,1-470-555-8720,4564 Lawrenceville Hwy,Tucker,GA,30084,2026-04-23
+C1177,Beth,Sullivan,BETH.SULLIVAN@ATT.NET,404.555.2901,3104 Smoke Rise Trl,Clarkston,GA,30021,17-Mar-2026
+C1081,Tesfaye,Park, tesfaye.park@att.net,404.555.0225,6598 Rockbridge Rd,Clarkston,GA,30021,"Feb 4, 2026"
+C1292,Juan,Bennett,juan.bennett@outlook.com,6785557977,3749 Montreal Rd,Decatur,Ga.,30032,11-May-2026
+C1621,Daniel,LeBlanc,daniel.leblanc@comcast.net,(770) 555-8664,2490 Lawrenceville Hwy,Decatur,GA,30030,2026-10-22
+C1238,Camila,Thompson,camila.thompson@yahoo.com,(470) 555-7691,5178 Hambrick Rd,Clarkston,GA,30021,04/12/26
+C1293,Peter,Hoang,peter.hoang@gmail.com,(470) 555-5373,6524 Smoke Rise Trl,Decatur,GA ,30032,2026-05-12
+C1564,Laxmi,Ibrahim,Laxmi.ibrahim@gmail.com ,+1 470 555 3945,4272 Rowland St,Decatur,GA,30032,2026-10-02
+C1347,Nicole,Lee,nicole.lee@outlook.com  ,404.555.2416,4146 Glendale Rd, clarkston  ,GA,30021,2026-06-11
+C1400,JAMES,LOPEZ,james.lopez@yahoo.com,(678) 555-3473,1363 Rowland St,Decatur,GA,30032,2026-07-05
+C1538,JUAN,CHEN,juan.chen@icloud.com,+1 470 555 0955,5243 Memorial Dr,Decatur,GA,30032,"Sep 17, 2026"
+,KHADIJA,SCOTT,khadija.scott@gmail.com,+1 404 555 7145,3293 Indian Creek Dr, clarkston  ,GA ,30021,"Nov 10, 2026"
+C1491,nathan,young,nathan.young@yahoo.com,(770) 555-4393,6810 Valley Brook Rd,CLARKSTON,GA,30021,2026-08-21
+C1275,thomas,clark,thomas.clark@gmail.com,678 555 5291,283 Lakeside Dr,Clarkston,GA,30021,"May 1, 2026"
+C1683,Min-jun,Rodriguez,minjun.rodriguez@outlook.com,404-555-7816,3196 Glendale Rd,Tucker,Ga,30084,11/24/26
+C1542,Sun,Ibrahim,Sun.ibrahim@comcast.net ,470 555 9465,6979 Rowland St,Tucker,GA,30084,2026-09-20
+C1396,jose,johnson,jose.johnson@outlook.com,470.555.5677,1384 E Ponce de Leon Ave,Stone Mountain,Ga,30083,"Jul 4, 2026"
+C1450,ana,osman,ana.osman@outlook.com,+1 470 555 2355,3735 Rockbridge Rd,Clarkston,GA,30021,7/25/2026
+C1154,sofia,iyer,sofia.iyer@gmail.com,678-555-6994,1148 Church St,Tucker,ga,30084,2026-03-05
+,CHRISTOPHER,NGUYEN,Christopher.nguyen@outlook.com ,,2974 Mountain Industrial Blvd,TUCKER,GA,30084-7818,"Feb 23, 2026"
+C1612,Tran,Bui,tran.bui@outlook.com,(678) 555-8879,2268 Jolly Ave,Clarkston,Ga,30021,2026-10-19
+C1377,Ines,Greene,ines.greene@att.net,7705550540,5077 Jolly Ave,Clarkston,Ga,30021,2026-06-23
+C1530,Brandon,Ahmed,brandon.ahmed@hotmail.com,(404)555-7991,6065 E Ponce de Leon Ave,Clarkston,GA,30021,2026-09-11
+C1575,HIROSHI,SAY,hiroshi.say@yahoo.com,(678) 555-6945,1145 Glendale Rd,Stone Mountain,GA ,30083,2026-10-06
+,Minh,Osman, minh.osman@outlook.com,404.555.7352,1102 Hambrick Rd,Clarkston,GA,30021-9440,25-Feb-2026
+C1574,MARIE,BROOKS,,4705552859,5318 Rowland St,Stone Mountain,GA,30083,10/06/26
+C1537,Emily,Wong,emily.wong@comcast.net,678 555 9217,1547 Lawrenceville Hwy, tucker  ,GA,30084,2026-09-16
+C1541,James,Baker,james.baker@hotmail.com,+1 404 555 4696,4448 Montreal Rd,Decatur,GA,30032,09/20/26
+C1421,DANIEL,PAW,daniel.paw@gmail.com,,6699 Montreal Rd,Scottdale,GA,30079,2026-07-14
+C1178,beth,bekele,BETH.BEKELE@YAHOO.COM,404-555-4919,6123 N Indian Creek Dr,Stone Mountain,GA,30083,17-Mar-2026
+C1013,Ama,Sharma,ama.sharma@outlook.com,(770) 555-5623,2614 Glendale Rd,Clarkston,GA,30021,2026-01-05
+C1480,KAREN,JACKSON,karen.jackson@gmail.com,404 555 2485,6150 Hambrick Rd,Stone Mountain,GA,30083,12-Aug-2026
+C1656,esther,asante,esther.asante@icloud.com,(770) 555-4953,1013 Mountain Industrial Blvd,Stone Mountain,GA ,30083,2026-11-13
+C1149,Miguel,Sharma,miguel.sharma@icloud.com,+1 678 555 8960,3285 Memorial Dr,Tucker,GA,30084,03/03/26
+C1242,RAVI,WALKER,Ravi.walker@gmail.com ,1-678-555-2610,3693 Valley Brook Rd,Tucker,GA,30084,04/15/26
+C1622,Adam,Rodriguez, adam.rodriguez@att.net,1-470-555-1342,3069 Smoke Rise Trl,Clarkston,GA,30021,"Oct 22, 2026"
+C1420,ARJUN,PHAM,Arjun.pham@icloud.com ,678 555 5803,5385 Hambrick Rd,Scottdale,Ga,30079,07/13/26
+C1654,Sun,Hill,sun.hill@gmail.com,470-555-0628,5292 N Indian Creek Dr,Clarkston,GA,30021-4843,11/12/26
+C1479,LUCIA,RAHIMI,LUCIA.RAHIMI@YAHOO.COM,7705554418,2542 E Ponce de Leon Ave,Stone Mountain,GA,30083,2026-08-11
+C1062,justin,johnson,Justin.johnson@outlook.com ,678.555.7693,6523 Church St,STONE MOUNTAIN,GA,30083,2026-01-25
+C1245,Emily,Hoang,Emily.hoang@gmail.com ,4705552359,6754 Rockbridge Rd,Clarkston,Ga.,30021,04/15/26
+C1160,Yusuf,Anderson,yusuf.anderson@outlook.com,(404) 555-6483,1028 Idlewood Rd,Decatur,Georgia,30032,2026-03-08
+C1270,efua,van dyke,efua.vandyke@att.net,(770) 555-5689,3716 Idlewood Rd,Clarkston,Ga.,30021-7781,2026-04-27
+C1373,ADAM,CAMPBELL,adam.campbell@gmail.com,(404) 555-9586,4768 Rowland St, clarkston  ,Ga,30021,2026-06-22
+C1646,anjali,abebe,anjali.abebe@hotmail.com,678.555.2046,273 Mountain Industrial Blvd,Clarkston,Ga.,30021-6731,2026-11-10
+C1371,Ngozi,Smith-Jones,ngozi.smithjones@yahoo.com  ,6785555949,2544 Jolly Ave,Tucker,ga,30084,2026-06-21
+C1667,omar,gupta,omar.gupta@outlook.com,(770) 555-4824,5184 Church St,Tucker,GA,30084,2026-11-17
+C1367,Joseph,Okonkwo,joseph.okonkwo@yahoo.com,4705559550,2955 Brockett Rd,Avondale Estates,Ga.,30002,6/20/2026
+C1286,Wei,Singh,wei.singh@gmail.com,(678) 555-9155,6390 Jolly Ave,Clarkston,GA,30021-1171,2026-05-07
+C1143,James,Karimi,james.karimi@att.net,4045556937,4291 N Indian Creek Dr,Clarkston,GA,30021,3/1/2026
+C1010,Adam,Ibrahim, adam.ibrahim@yahoo.com,678.555.4252,2782 Mountain Industrial Blvd,Tucker,GA,30084,"Jan 4, 2026"
+C1141,HUSSEIN,NGUYEN,hussein.nguyen@att.net,(770) 555-8412,3957 Brockett Rd,Clarkston,GA,30021,28-Feb-2026
+C1281,Hussein,Mensah,hussein.mensah@gmail.com,770.555.6841,6295 Church St,Clarkston,GA,30021,5/3/2026
+C1539,Kofi,Hernandez, kofi.hernandez@gmail.com,404 555 7250,5306 Brockett Rd,Clarkston ,GA,30021,18-Sep-2026
+C1504,William,Baptiste,william.baptiste@gmail.com,(770) 555-9602,3272 Rockbridge Rd,Decatur,GA,30032,26-Aug-2026
+C1484,Arjun,Whitfield,arjun.whitfield@outlook.com,(770) 555-6452,6827 Mountain Industrial Blvd,Clarkston,GA,30021-5742,2026-08-15
+C1211,stephanie,martin,stephanie.martin@yahoo.com,+1 770 555 1338,3882 Glendale Rd,Stone Mountain,Ga.,30083,2026-03-28
+C1636,Aisha,Martin,AISHA.MARTIN@COMCAST.NET,6785554575,5921 Lakeside Dr,Clarkston,GA,30021,2026-11-03
+C1561,Malik,Moreno,malik.moreno@gmail.com,678-555-8080,892 Valley Brook Rd,Decatur,Georgia,30030,2026-09-28
+C1680,ABDI,SINGH,Abdi.singh@comcast.net ,(770)555-1415,4773 Jolly Ave, scottdale  ,Ga.,30079,23-Nov-2026
+C1597,Peter,Thompson,peter.thompson@yahoo.com,1-404-555-2723,6931 Hambrick Rd,Stone Mountain,GA,30083,10/14/26
+C1002,NADIA,ALVAREZ,nadia.alvarez@comcast.net,470-555-6421,3927 Mountain Industrial Blvd,Clarkston,ga,30021,2026-01-01
+,Sarah,Bekele,sarah.bekele@att.net,678 555 1104,1250 Idlewood Rd,Stone Mountain,GA,30083,2026-04-06
+C1158,AARON,ADAMS,aaron.adams@outlook.com,(470) 555-3613,2310 Idlewood Rd,Lilburn,Ga.,30047,03/07/26
+C1384,Hussein,McKenzie,hussein.mckenzie@outlook.com,1-770-555-8055,4420 Glendale Rd,Stone Mountain,GA,30083,2026-06-27
+C1684,JI-WOO,SINGH,jiwoo.singh@comcast.net,4705553783,1861 Smoke Rise Trl,Scottdale,ga,30079,2026-11-24
+C1631,Ravi,O'Brien,ravi.obrien@hotmail.com,+1 770 555 8812,4948 N Indian Creek Dr,Decatur,GA,30032-8751,11/1/2026
+C1215,rosa,warsame,rosa.warsame@gmail.com,1-678-555-6632,1186 Church St,Tucker,GA,30084,"Apr 1, 2026"
+C1677,INES,DANG,INES.DANG@ICLOUD.COM,1-470-555-1289,4691 Smoke Rise Trl,Clarkston ,ga,30021,22-Nov-2026
+C1188,HIROSHI,WALKER,hiroshi.walker@icloud.com,+1 470 555 1715,5205 Montreal Rd, clarkston  ,GA ,30021,2026-03-19
+C1381,Ravi,Miller,ravi.miller@icloud.com  ,(678) 555-9056,4338 Lawrenceville Hwy,Clarkston,Ga,30021,06/27/26
+C1357,bishnu,nelson,bishnu.nelson@gmail.com,6785551757,653 Montreal Rd,Stone Mountain,GA,30083,"Jun 16, 2026"
+C1453,Ram,Taylor,ram.taylor@outlook.com,1-404-555-1036,6372 Memorial Dr,Stone Mountain,ga,30083,"Jul 26, 2026"
+C1203,LINH,MORALES,linh.morales@outlook.com,(470) 555-6523,5702 Smoke Rise Trl,Clarkston,GA,30021,"Mar 26, 2026"
+C1061,sarah,edwards, sarah.edwards@comcast.net,4045550317,4222 Memorial Dr,Decatur,ga,30030,2026-01-25
+C1152,farida,ramirez,farida.ramirez@yahoo.com,6785551649,2701 Lakeside Dr,Clarkston,GA,30021,03/04/26
+C1604,Wei,Van Dyke,wei.vandyke@yahoo.com,(678) 555-7752,6984 Market St,Lilburn,GA,30047,"Oct 16, 2026"
+C1689,Marie,Thompson,marie.thompson@gmail.com,770-555-8262,6922 Lakeside Dr,Avondale Estates,GA,30002,2026-11-25
+C1584,Karen,Warsame,karen.warsame@yahoo.com,(770) 555-2512,1824 Lakeside Dr,Decatur,GA,30030,"Oct 9, 2026"
+C1240,John,Edwards,john.edwards@gmail.com,(404) 555-6691,167 Montreal Rd,Clarkston,GA,30021,2026-04-12
+C1218,Hui,Hoang,hui.hoang@att.net,770.555.9483,1951 Lakeside Dr,Stone Mountain,GA,30083,2-Apr-2026
+C1282,luis,jean-baptiste,luis.jeanbaptiste@gmail.com,(770)555-1327,5967 Jolly Ave,Decatur,Georgia,30030,2026-05-04
